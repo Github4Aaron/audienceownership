@@ -17,6 +17,7 @@
     <nav class="nav" aria-label="Main">
       <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Blog</a>
       <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+      <a class="nav-cta" href="{{ '/subscribe/' | relative_url }}"{% if page.url == '/subscribe/' %} aria-current="page"{% endif %}>Subscribe</a>
     </nav>
   </div>
 </header>
@@ -29,6 +30,7 @@
     <nav class="nav" aria-label="Footer">
       <a href="{{ '/blog/' | relative_url }}">Blog</a>
       <a href="{{ '/about/' | relative_url }}">About</a>
+      <a href="{{ '/subscribe/' | relative_url }}">Subscribe</a>
       <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
       {% if site.x_url != "" %}<a href="{{ site.x_url }}">X</a>{% endif %}
       {% if site.instagram_url != "" %}<a href="{{ site.instagram_url }}">Instagram</a>{% endif %}

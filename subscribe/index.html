@@ -1,0 +1,24 @@
+---
+layout: default
+title: "Subscribe"
+description: "One short, practical email a week on building an audience you own."
+---
+<section class="wrap sub">
+  <div class="sub-copy">
+    <p class="eyebrow">The weekly email</p>
+    <h1>Own the line to your audience.</h1>
+    <p class="lede">One short email a week. Real cases of creators and athletes who lost their reach overnight, and the plain-English steps to make sure it never happens to you.</p>
+    <ul class="ticks">
+      <li>What went wrong for someone, and the lesson in it</li>
+      <li>One tool or tactic, explained without jargon</li>
+      <li>Five minutes to read. Unsubscribe any time.</li>
+    </ul>
+  </div>
+  <form class="glass sub-form" {% if site.kit_form_action != "" %}action="{{ site.kit_form_action }}" method="post"{% else %}onsubmit="return false"{% endif %}>
+    <h2>Join free</h2>
+    <label for="sub-email">Email address</label>
+    <input id="sub-email" name="email_address" type="email" required autocomplete="email" placeholder="you@example.com"{% if site.kit_form_action == "" %} disabled{% endif %}>
+    <button class="btn solid" type="submit"{% if site.kit_form_action == "" %} disabled{% endif %}>Subscribe</button>
+    {% if site.kit_form_action == "" %}<p class="small">Signups open soon. Check back shortly.</p>{% else %}<p class="small">No spam. One email a week.</p>{% endif %}
+  </form>
+</section>
