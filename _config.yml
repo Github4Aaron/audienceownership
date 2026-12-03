@@ -1,0 +1,28 @@
+# Site settings. Change the text between the quotes, then commit.
+title: "Audience Ownership"
+description: "You built the audience. You should own the relationship. Practical guides for creators, athletes and entrepreneurs."
+url: "https://audienceownership.io"
+author: "Aaron"
+
+# Optional email signup. Paste your Kit (or other) form "action" URL between the quotes to show the signup box.
+kit_form_action: ""
+
+# Social links (leave empty to hide)
+x_url: ""
+instagram_url: ""
+facebook_url: ""
+
+permalink: /blog/:title/
+timezone: America/New_York
+markdown: kramdown
+excerpt_separator: "<!--more-->"
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - POSTING-GUIDE.md
+  - post-template.md

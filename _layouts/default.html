@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+{% feed_meta %}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="{{ '/' | relative_url }}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="#fff"/><circle cx="12" cy="12" r="10.5" fill="none" stroke="#fff" stroke-opacity=".35"/></svg>{{ site.title }}</a>
+    <nav class="nav" aria-label="Main">
+      <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Blog</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+    </nav>
+  </div>
+</header>
+<main>
+{{ content }}
+</main>
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p>© {{ 'now' | date: '%Y' }} {{ site.title }}</p>
+    <nav class="nav" aria-label="Footer">
+      <a href="{{ '/blog/' | relative_url }}">Blog</a>
+      <a href="{{ '/about/' | relative_url }}">About</a>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      {% if site.x_url != "" %}<a href="{{ site.x_url }}">X</a>{% endif %}
+      {% if site.instagram_url != "" %}<a href="{{ site.instagram_url }}">Instagram</a>{% endif %}
+      {% if site.facebook_url != "" %}<a href="{{ site.facebook_url }}">Facebook</a>{% endif %}
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

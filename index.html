@@ -1,0 +1,48 @@
+---
+layout: default
+title: "Audience Ownership"
+---
+<section class="hero">
+  {% include hero-art.svg %}
+  <div class="wrap hero-in">
+    <h1>You built the audience. You should own the relationship.</h1>
+    <div>
+      <p>Platforms give creators, athletes and entrepreneurs reach, and keep the relationship for themselves. We write about building a direct line to the people who follow you.</p>
+      <div class="actions">
+        <a class="btn solid" href="{{ '/blog/' | relative_url }}">Read the blog</a>
+        <a class="btn" href="{{ '/about/' | relative_url }}">Why ownership matters</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div>
+      <h2>Rented reach, owned relationships</h2>
+      <p style="color:var(--z400)">A following on a platform lives on someone else's terms. An owned audience goes wherever you go.</p>
+    </div>
+    <div class="points">
+      <div class="glass"><h3>The algorithm decides</h3><p>On a platform, a formula you can't see chooses who sees each post.</p></div>
+      <div class="glass"><h3>Accounts can vanish</h3><p>A suspension or a dying app can cut you off from everyone overnight.</p></div>
+      <div class="glass"><h3>A direct line stays</h3><p>An email list or community you control reaches every member, every time.</p></div>
+      <div class="glass"><h3>It travels with you</h3><p>Change teams, tools or careers, and your audience comes along.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="head-row"><h2>Latest from the blog</h2><a class="btn" href="{{ '/blog/' | relative_url }}">All posts</a></div>
+    <div class="cards">
+      {% for post in site.posts limit:3 %}
+      <a class="glass card" href="{{ post.url | relative_url }}">
+        <span class="date">{{ post.date | date: "%b %-d, %Y" }}</span>
+        <h3>{{ post.title }}</h3>
+        <p>{% if post.description %}{{ post.description }}{% else %}{{ post.excerpt | strip_html | truncate: 140 }}{% endif %}</p>
+      </a>
+      {% endfor %}
+    </div>
+    {% include signup.html %}
+  </div>
+</section>

@@ -1,0 +1,12 @@
+{% if site.kit_form_action != "" %}
+<form class="glass signup" action="{{ site.kit_form_action }}" method="post">
+  <h2>Own your audience</h2>
+  <p>One short, practical email a week on building a direct line to the people who follow you.</p>
+  <div class="row">
+    <label class="sr" for="email">Email address</label>
+    <input id="email" name="email_address" type="email" required autocomplete="email" placeholder="you@example.com">
+    <button class="btn" type="submit">Subscribe</button>
+  </div>
+  <p class="small">No spam. Unsubscribe any time.</p>
+</form>
+{% endif %}
