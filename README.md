@@ -26,3 +26,19 @@ Edit `_config.yml`: site title, description, social links, and `kit_form_action`
 - `_posts/`: one file per post
 - `_layouts/`, `_includes/`, `assets/css/style.css`: design
 - `CNAME`: tells GitHub Pages to use audienceownership.io
+
+## Scheduling posts (after the switch to GitHub Actions)
+
+1. Write the post as usual, but give the file a **future date**, for example `_posts/2026-12-15-my-post.md` with `date: 2026-12-15 06:00:00 -0500` in the front matter.
+2. Commit it to `main` any time. It stays hidden until its date.
+3. Every morning at about 6:17 a.m. New York time, the "Build and publish site" workflow rebuilds the site and any post whose date has arrived goes live.
+4. Need it live right now? Repo → **Actions** → **Build and publish site** → **Run workflow**.
+
+Recommended rhythm: **2 posts a week, Tuesday and Thursday mornings.** Batch-write them on the weekend and schedule ahead.
+
+## Email signup
+
+The **Subscribe** page lives at `/subscribe/`. Until a Kit form is connected, the form shows "Signups open soon." To turn it on:
+1. In Kit (kit.com): Grow → Landing Pages & Forms → create an inline form.
+2. Copy the form's `action` URL (looks like `https://app.kit.com/forms/1234567/subscriptions`).
+3. Paste it into `kit_form_action` in `_config.yml` and commit. The Subscribe page, blog and posts all start collecting emails.
