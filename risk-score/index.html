@@ -1,0 +1,54 @@
+---
+layout: default
+title: "Platform Risk Score"
+description: "Eight yes-or-no questions, two minutes: how exposed is your audience if one platform shuts you out tomorrow?"
+image: /assets/img/cameras-tan.jpg
+---
+{% include hero.html size="short" img="/assets/img/cameras-tan.jpg" kicker="Free quiz · 2 minutes" title="What's your Platform Risk Score?" lede="Eight yes-or-no questions. Find out how much of your audience you'd keep if one platform shut you out tomorrow." %}
+
+<section class="band">
+  <div class="w narrow">
+    <form id="quiz" class="quiz">
+      <ol>
+        <li><p>Do you have an email list you can export?</p></li>
+        <li><p>Have you emailed that list in the last 30 days?</p></li>
+        <li><p>Do you own a domain name, registered in your name?</p></li>
+        <li><p>Is your signup link in every bio?</p></li>
+        <li><p>Do you have two-step login on every account?</p></li>
+        <li><p>Have you downloaded a copy of your posts and data in the last 3 months?</p></li>
+        <li><p>Do you have an active presence on a second platform?</p></li>
+        <li><p>Do you keep contact details (email or phone) for your top clients or partners off the platform?</p></li>
+      </ol>
+      <button class="btn solid" type="submit">See my score</button>
+    </form>
+    <div id="result" class="result" hidden aria-live="polite">
+      <p class="kicker">Your Platform Risk Score</p>
+      <h2 id="score"></h2>
+      <p class="lede mute" id="verdict" style="max-width:none"></p>
+      <div class="row"><a class="btn solid" href="{{ '/checklist/' | relative_url }}">Get the free 30-minute checklist</a><a class="btn" href="{{ '/subscribe/' | relative_url }}">Join the weekly email</a></div>
+      <p class="small mute" style="margin-top:28px">Want a second home built around ownership? <a href="{{ '/riftn/' | relative_url }}">See why I build on Riftn</a>.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var f=document.getElementById('quiz');
+  f.querySelectorAll('li').forEach(function(li,i){
+    var d=document.createElement('div'); d.className='yn';
+    d.innerHTML='<label><input type="radio" name="q'+i+'" value="1" required> Yes</label><label><input type="radio" name="q'+i+'" value="0"> No</label>';
+    li.appendChild(d);
+  });
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var yes=0; for(var i=0;i<8;i++){var c=f.querySelector('input[name=q'+i+']:checked'); if(c&&c.value==='1')yes++;}
+    var risk=8-yes, label, text;
+    if(risk<=2){label='Low risk';text='You could lose an account without losing your audience. Keep the habits going.';}
+    else if(risk<=5){label='Medium risk';text='A ban or outage would hurt, but you have a start. The checklist closes the gaps in about 30 minutes.';}
+    else{label='High risk';text='One platform decision could cut you off from most of your audience. Start with an email list this week.';}
+    document.getElementById('score').textContent=label+': '+yes+' of 8 protections in place';
+    document.getElementById('verdict').textContent=text;
+    var r=document.getElementById('result'); r.hidden=false; r.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+})();
+</script>
