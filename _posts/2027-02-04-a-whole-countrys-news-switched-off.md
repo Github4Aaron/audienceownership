@@ -1,4 +1,5 @@
 ---
+image: /assets/img/vintage-mic.jpg
 title: "A whole country's news, switched off"
 description: "When Meta blocked news in Canada, outlets lost 85% of their engagement on Facebook and Instagram, and nothing replaced it."
 date: 2027-02-04 06:00:00 -0500

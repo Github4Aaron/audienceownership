@@ -1,4 +1,5 @@
 ---
+image: /assets/img/vlogger-smiling.jpg
 title: "The night TikTok went dark"
 description: "For about 14 hours in January 2025, 170 million Americans couldn't open TikTok. Creators found out how much of their business they actually owned."
 date: 2026-12-22 06:00:00 -0500

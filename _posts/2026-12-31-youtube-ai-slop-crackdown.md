@@ -1,4 +1,5 @@
 ---
+image: /assets/img/camera-dark.jpg
 title: "YouTube's 2026 cleanup is catching real creators too"
 description: "YouTube wiped channels with 35 million subscribers for 'inauthentic' content. Faceless creators who never used AI say they're getting hit as well."
 date: 2026-12-31 06:00:00 -0500

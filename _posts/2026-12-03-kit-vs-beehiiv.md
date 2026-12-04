@@ -1,4 +1,5 @@
 ---
+image: /assets/img/editor-night.jpg
 title: "Kit vs beehiiv: which email platform should you use?"
 description: "An honest comparison for creators who want to own their audience. Prices checked December 3, 2026."
 ---

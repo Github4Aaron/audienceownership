@@ -1,4 +1,5 @@
 ---
+image: /assets/img/vlogger-loft.jpg
 title: "Child influencers get a trust fund now. Who gets the audience?"
 description: "Illinois, California and other states now make parents set aside part of a child creator's earnings. The account itself is a different question."
 date: 2027-02-11 06:00:00 -0500

@@ -1,4 +1,5 @@
 ---
+image: /assets/img/camera-red.jpg
 title: "Nearly a million followers, deleted by a robot"
 description: "Meta's AI flagged an English-teaching business for fraud. The appeal was handled by AI too. Here's what that teaches every creator."
 date: 2026-12-08 06:00:00 -0500

@@ -1,4 +1,5 @@
 ---
+image: /assets/img/podcast-woman.jpg
 title: "Rented reach vs. owned relationships: what 25 stories taught us"
 description: "Bans, shutdowns, policy changes and broken promises. After 25 real cases, five rules for building an audience no one can take away."
 date: 2027-03-02 06:00:00 -0500

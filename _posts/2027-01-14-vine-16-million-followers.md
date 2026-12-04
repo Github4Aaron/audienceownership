@@ -1,4 +1,5 @@
 ---
+image: /assets/img/film-strip.jpg
 title: "Vine had stars with 16 million followers. Then it closed."
 description: "When Twitter shut down Vine, its biggest creators survived for one reason: they had already moved their fans elsewhere."
 date: 2027-01-14 06:00:00 -0500

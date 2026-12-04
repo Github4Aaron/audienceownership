@@ -1,23 +1,17 @@
 ---
 layout: default
 title: "Blog"
-description: "Practical writing on building an audience you own."
+description: "Real stories of creators and athletes who lost their reach overnight, and practical steps to build an audience you own."
+image: /assets/img/film-strip.jpg
 ---
-<div class="wrap">
-  <header class="page-head">
-    <h1>Blog</h1>
-    <p>Practical writing on building a direct line to the people who follow you.</p>
-  </header>
-  <div class="list">
-    {% for post in site.posts %}
-    <a class="item" href="{{ post.url | relative_url }}">
-      <span class="date">{{ post.date | date: "%b %-d, %Y" }}<br>{% include read-time.html content=post.content %}</span>
-      <div>
-        <h2>{{ post.title }}</h2>
-        <p>{% if post.description %}{{ post.description }}{% else %}{{ post.excerpt | strip_html | truncate: 160 }}{% endif %}</p>
-      </div>
-    </a>
-    {% endfor %}
+{% include hero.html size="short" img="/assets/img/film-strip.jpg" kicker="The blog" title="Stories of reach lost, and lessons kept" lede="New stories every Tuesday and Thursday. Every fact links to its source." %}
+
+<section class="band tight">
+  <div class="w">
+    <div class="cards all">
+      {% for post in site.posts %}{% include card.html post=post desc=true %}{% endfor %}
+    </div>
   </div>
-  {% include signup.html %}
-</div>
+</section>
+
+{% include signup.html %}

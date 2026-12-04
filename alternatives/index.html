@@ -1,0 +1,49 @@
+---
+layout: default
+title: "Alternatives to YouTube"
+description: "Nebula, Floatplane, Vimeo, PeerTube, Rumble and Riftn: how each one pays creators and what to watch out for."
+image: /assets/img/camera-dark.jpg
+---
+{% include hero.html img="/assets/img/camera-dark.jpg" kicker="Alternatives" title="Beyond YouTube: where else your work can live" lede="Six places to publish video, how each one pays creators, and the catch with each. None of them replaces an email list. All of them spread your risk." %}
+
+<section class="band">
+  <div class="w narrow">
+    <p class="kicker">How to use this page</p>
+    <h2>Spread the risk, keep the list</h2>
+    <p class="lede mute" style="max-width:none">A simple rule: post where your audience is, keep a copy of your work somewhere you control, and invite people onto your email list from every platform. If one platform bans you or changes its pay, the others keep going and your list still reaches everyone.</p>
+  </div>
+</section>
+
+<section class="band brown">
+  <div class="w">
+    <ul class="alts">
+      {% for a in site.data.alternatives %}
+      <li{% if a.me %} class="me"{% endif %}>
+        <div><h3>{{ a.name }}</h3><span class="what">{{ a.what }}</span>
+          {% if a.me %}<div class="row" style="margin-top:24px"><a class="btn solid" href="https://riftn.com/r/N849U2PZ" rel="sponsored noopener">Visit Riftn</a></div><p class="small" style="margin-top:14px;color:var(--brown-mute)">Referral link. <a href="{{ '/riftn/' | relative_url }}">Why I support it, and what I earn.</a></p>{% endif %}
+        </div>
+        <dl>
+          <div><dt>How creators earn</dt><dd>{{ a.earn }}</dd></div>
+          <div><dt>What to watch</dt><dd>{{ a.watch }}</dd></div>
+          <div><dt>Sources</dt><dd class="src">{% for s in a.sources %}<a href="{{ s.url }}">{{ s.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</dd></div>
+        </dl>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="small" style="margin-top:40px;color:var(--brown-mute);max-width:70ch">Terms change often. Figures are as reported by each source on the date shown; check the platform's own current terms before you rely on any of them.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="w split middle">
+    <div class="photo"><img src="{{ '/assets/img/podcaster-talk.jpg' | relative_url }}" alt="A creator talking into a microphone at his desk" loading="lazy"></div>
+    <div>
+      <p class="kicker">Whatever you pick</p>
+      <h2>The list comes first</h2>
+      <p class="lede mute">Every platform above can change its terms. Your email list can't be switched off by any of them.</p>
+      <div class="row"><a class="btn solid" href="{{ '/own/' | relative_url }}">Six ways to own it</a><a class="btn" href="{{ '/blog/move-followers-to-email/' | relative_url }}">Move followers to email</a></div>
+    </div>
+  </div>
+</section>
+
+{% include signup.html %}

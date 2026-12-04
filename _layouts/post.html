@@ -1,29 +1,30 @@
 ---
 layout: default
 ---
-<article class="wrap post">
-  <header class="post-head">
-    <p class="meta"><a href="{{ '/blog/' | relative_url }}">Blog</a> · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time> · {% include read-time.html content=content %}</p>
+{% assign img = page.image | default: '/assets/img/film-strip.jpg' %}{% if img contains 'og-image' %}{% assign img = '/assets/img/film-strip.jpg' %}{% endif %}
+<section class="hero on-photo post-hero">
+  <img src="{{ img | relative_url }}" alt="" fetchpriority="high">
+  <div class="w">
+    <p class="kicker"><a href="{{ '/blog/' | relative_url }}">Blog</a></p>
     <h1>{{ page.title }}</h1>
     {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
-  </header>
+    <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time> · {% include read-time.html content=content %}</p>
+  </div>
+</section>
+<article class="article w">
   <div class="prose">
     {{ content }}
   </div>
-  {% include signup.html %}
-  {% if site.related_posts.size > 0 %}
-  <section class="more" aria-label="Keep reading">
-    <h2>Keep reading</h2>
-    <div class="cards two">
-      {% for post in site.related_posts limit:2 %}
-      <a class="glass card" href="{{ post.url | relative_url }}">
-        <span class="date">{{ post.date | date: "%b %-d, %Y" }} · {% include read-time.html content=post.content %}</span>
-        <h3>{{ post.title }}</h3>
-        <p>{% if post.description %}{{ post.description }}{% else %}{{ post.excerpt | strip_html | truncate: 140 }}{% endif %}</p>
-      </a>
-      {% endfor %}
-    </div>
-  </section>
-  {% endif %}
-  <p class="back"><a href="{{ '/blog/' | relative_url }}">← All posts</a></p>
+  <p class="back"><a class="link" href="{{ '/blog/' | relative_url }}">← All stories</a></p>
 </article>
+{% if site.related_posts.size > 0 %}
+<section class="band tight brown" aria-label="Keep reading">
+  <div class="w">
+    <div class="head"><h2>Keep reading</h2><a class="btn" href="{{ '/blog/' | relative_url }}">All stories</a></div>
+    <div class="cards two">
+      {% for post in site.related_posts limit:2 %}{% include card.html post=post desc=true %}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+{% include signup.html %}

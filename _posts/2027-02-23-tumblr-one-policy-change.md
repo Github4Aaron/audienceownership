@@ -1,4 +1,5 @@
 ---
+image: /assets/img/film-strip.jpg
 title: "Tumblr: one policy change, a third of the traffic gone"
 description: "When Tumblr banned adult content in December 2018, artists and whole communities lost their home. The platform lost nearly 30% of its traffic in three months."
 date: 2027-02-23 06:00:00 -0500

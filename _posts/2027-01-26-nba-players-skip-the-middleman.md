@@ -1,4 +1,5 @@
 ---
+image: /assets/img/basketball.jpg
 title: "Why NBA players are starting newsletters"
 description: "Russell Westbrook, Kyle Kuzma and Kareem Abdul-Jabbar are writing straight to fans' inboxes. Here's why that's smart."
 date: 2027-01-26 06:00:00 -0500

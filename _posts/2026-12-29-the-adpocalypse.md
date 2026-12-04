@@ -1,4 +1,5 @@
 ---
+image: /assets/img/director.jpg
 title: "The Adpocalypse: when YouTube's advertisers walked out"
 description: "In 2017, an advertiser boycott cut some creators' YouTube income by 80% or more, through no fault of their own."
 date: 2026-12-29 06:00:00 -0500

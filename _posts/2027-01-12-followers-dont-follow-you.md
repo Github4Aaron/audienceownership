@@ -1,4 +1,5 @@
 ---
+image: /assets/img/podcast-brick.jpg
 title: "Followers don't follow you, even if you're Ninja"
 description: "The world's most famous streamer moved platforms in 2019. Most of his live audience stayed behind."
 date: 2027-01-12 06:00:00 -0500

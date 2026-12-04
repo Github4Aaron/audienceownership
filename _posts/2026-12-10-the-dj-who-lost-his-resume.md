@@ -1,4 +1,5 @@
 ---
+image: /assets/img/festival.jpg
 title: "The DJ who lost his résumé"
 description: "Ten thousand followers and a million monthly impressions, gone after a false flag. Small accounts get hit too."
 date: 2026-12-10 06:00:00 -0500

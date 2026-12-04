@@ -1,4 +1,5 @@
 ---
+image: /assets/img/vlogger-loft.jpg
 title: "What audience ownership means, in plain English"
 description: "Reach is what a platform lends you. A relationship is what you keep."
 ---

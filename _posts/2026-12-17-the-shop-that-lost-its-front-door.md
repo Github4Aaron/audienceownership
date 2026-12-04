@@ -1,4 +1,5 @@
 ---
+image: /assets/img/kitchen-shoot.jpg
 title: "The spray-tan shop that lost its front door"
 description: "Ten years of Instagram posts, gone with one switch. And because the accounts were linked, her personal profiles went too."
 date: 2026-12-17 06:00:00 -0500

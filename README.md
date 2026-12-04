@@ -12,7 +12,8 @@ A Jekyll site hosted free on GitHub Pages. GitHub builds it automatically every 
 
 To edit a post: open it in `_posts`, click the pencil icon, change it, commit.
 To delete a post: open it, click the three dots, **Delete file**, commit.
-To add an image: open `assets/images` (create it with Add file → Upload files the first time), upload, then use `![description](/assets/images/file-name.jpg)` in the post.
+To pick the photo behind a post and its card: set `image:` at the top of the post to any file in `assets/img` (upload new photos there).
+To add an image inside a post: open `assets/images` (create it with Add file → Upload files the first time), upload, then use `![description](/assets/images/file-name.jpg)` in the post.
 
 ## Change site settings
 
@@ -22,6 +23,8 @@ Edit `_config.yml`: site title, description, social links, and `kit_form_action`
 
 - `index.html`: home page
 - `about.md`: about page
+- `own/`, `alternatives/`, `riftn/`: Own Your Audience, Alternatives to YouTube, Why I support Riftn
+- `_data/`: the stats, six ways and alternatives lists (edit these to change those sections everywhere)
 - `blog/index.html`: list of all posts
 - `_posts/`: one file per post
 - `_layouts/`, `_includes/`, `assets/css/style.css`: design

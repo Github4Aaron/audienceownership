@@ -1,4 +1,5 @@
 ---
+image: /assets/img/home-studio.jpg
 title: "You paid for support. Nobody answered."
 description: "Meta Verified promised direct customer support. During the 2025 ban wave, paying customers say it didn't help."
 date: 2026-12-15 06:00:00 -0500
