@@ -31,36 +31,23 @@ title: "Audience Ownership"
   </div>
 </section>
 
-<section class="band brown" id="alts">
-  <div class="w">
-    <p class="kicker">Alternatives</p>
-    <h2 style="max-width:16ch">Beyond YouTube: where else your work can live</h2>
-    <p class="lede mute">None of these replace an email list. They do spread your risk, and some pay creators far more directly.</p>
-    <ul class="alts">
-      {% for a in site.data.alternatives %}
-      <li{% if a.me %} class="me"{% endif %}><div><h3>{{ a.name }}</h3><span class="what">{{ a.what }}</span></div><p>{{ a.short }}</p></li>
-      {% endfor %}
-    </ul>
-    <div class="row"><a class="btn solid" href="{{ '/alternatives/' | relative_url }}">Compare them properly</a></div>
-  </div>
-</section>
-
-<section class="band" id="riftn">
+<section class="band brown" id="riftn">
   <div class="w split">
     <div>
-      <p class="kicker">Field notes</p>
-      <blockquote class="quote">“I don't tell you to leave anywhere. I tell you to keep a door you own. Here's the one I'm building behind.”</blockquote>
-      <div class="row"><a class="btn solid" href="https://riftn.com/r/N849U2PZ" rel="sponsored noopener">Have a look at Riftn</a><a class="btn" href="{{ '/riftn/' | relative_url }}">Why I support it</a></div>
+      <p class="kicker">Riftn: a rising alternative</p>
+      <h2>The platform built for owning your audience</h2>
+      <p class="lede mute">Riftn is open-source, user-owned social media: video, live streaming, a feed, messaging and communities in one place. It's where I'm building.</p>
+      <div class="row"><a class="btn solid" href="https://riftn.com/r/N849U2PZ" rel="sponsored noopener">Join Riftn</a><a class="btn" href="{{ '/riftn/' | relative_url }}">Why Riftn leads</a></div>
     </div>
     <div class="ledger">
-      <div><h3>Why I'm on it</h3><ul><li>It's open source: the code is public, and anyone can build on it.</li><li>It calls itself user-owned, and it publishes its own numbers on a public stats page.</li><li>Video, streaming, messaging and communities in one place.</li></ul></div>
-      <div><h3>What to watch</h3><ul><li>It's early. The audience is small next to YouTube.</li><li>Its token hasn't launched on-chain yet, by its own docs.</li><li>Test anything it promises before you rely on it.</li></ul></div>
-      <p class="disc">Disclosure: I've supported Riftn since its DeHub days and hold its token. The button above is my referral link; if you join through it, I earn a share of what you spend there. It costs you nothing, and I'd write the same notes without it.</p>
+      <div><h3>Why it leads</h3><ul><li>Open source: the code is public on GitHub.</li><li>Built to be user-owned, with revenue sharing for creators.</li><li>It publishes its own users, revenue and costs.</li></ul></div>
+      <div><h3>What to watch</h3><ul><li>It's early, and the audience is still small.</li><li>Its token hasn't launched on-chain yet, by its own docs.</li><li>Test what it promises with your own work.</li></ul></div>
+      <p class="disc">Also worth knowing: Nebula, Floatplane, Vimeo, PeerTube and Rumble. <a href="{{ '/riftn/#compare' | relative_url }}">See the comparison</a>. Disclosure: I've supported Riftn since its DeHub days and hold its token. The Join button is my referral link; if you join through it, I earn a share of what you spend there. It costs you nothing.</p>
     </div>
   </div>
 </section>
 
-<section class="band brown" id="posts">
+<section class="band" id="posts">
   <div class="w">
     <div class="head"><h2>Latest stories</h2><a class="btn" href="{{ '/blog/' | relative_url }}">All stories</a></div>
     <div class="cards">
@@ -69,7 +56,7 @@ title: "Audience Ownership"
   </div>
 </section>
 
-<section class="band">
+<section class="band brown">
   <div class="w">
     <p class="kicker">New here?</p>
     <h2 style="max-width:16ch">Start with three steps</h2>

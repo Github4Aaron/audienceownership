@@ -20,11 +20,11 @@ Audience Ownership explores a different model: one where creators, athletes and 
 
 ## What you'll find here
 
-Real stories of people who lost their reach overnight, plain-English guides, honest comparisons of [the alternatives](/alternatives/) and [six ways to own your audience](/own/). No jargon left unexplained, and every fact links to its source.
+Real stories of people who lost their reach overnight, plain-English guides, [six ways to own your audience](/own/) and a close look at [Riftn, a rising alternative](/riftn/). No jargon left unexplained, and every fact links to its source.
 
 ## A note on Riftn
 
-I build on Riftn, an open-source, user-owned social platform, and I hold its token. Where I link to it, I use a referral link and say so. [Here's why I support it, and exactly what I earn](/riftn/).
+Riftn is the platform I'd point a creator to first: open-source, user-owned social media. I build on it, and I hold its token. Where I link to it, I use a referral link and say so. [Here's why I support it, and exactly what I earn](/riftn/).
 
 </div>
 </article>

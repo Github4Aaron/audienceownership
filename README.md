@@ -23,8 +23,8 @@ Edit `_config.yml`: site title, description, social links, and `kit_form_action`
 
 - `index.html`: home page
 - `about.md`: about page
-- `own/`, `alternatives/`, `riftn/`: Own Your Audience, Alternatives to YouTube, Why I support Riftn
-- `_data/`: the stats, six ways and alternatives lists (edit these to change those sections everywhere)
+- `own/`, `riftn/`: Own Your Audience, and the Riftn tab (with the comparison chart). `alternatives/` just forwards to `riftn/`
+- `_data/`: the stats, six ways and comparison-chart lists (edit these to change those sections everywhere)
 - `blog/index.html`: list of all posts
 - `_posts/`: one file per post
 - `_layouts/`, `_includes/`, `assets/css/style.css`: design
