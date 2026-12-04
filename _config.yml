@@ -5,7 +5,7 @@ url: "https://audienceownership.io"
 author: "Aaron"
 
 # Optional email signup. Paste your Kit (or other) form "action" URL between the quotes to show the signup box.
-kit_form_action: ""
+kit_form_action: "https://app.kit.com/forms/10283722/subscriptions"
 
 # Social links (leave empty to hide)
 x_url: ""
