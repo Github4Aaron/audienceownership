@@ -6,39 +6,56 @@
 {% seo %}
 {% feed_meta %}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#15120f">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+{%- capture links -%}
+<a href="{{ '/own/' | relative_url }}"{% if page.url == '/own/' %} aria-current="page"{% endif %}>Own Your Audience</a>
+<a href="{{ '/alternatives/' | relative_url }}"{% if page.url == '/alternatives/' %} aria-current="page"{% endif %}>Alternatives</a>
+<a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Blog</a>
+<a href="{{ '/riftn/' | relative_url }}"{% if page.url == '/riftn/' %} aria-current="page"{% endif %}>Why Riftn</a>
+<a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+{%- endcapture %}
 <header class="top">
-  <div class="wrap bar">
-    <a class="brand" href="{{ '/' | relative_url }}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="#fff"/><circle cx="12" cy="12" r="10.5" fill="none" stroke="#fff" stroke-opacity=".35"/></svg>{{ site.title }}</a>
+  <div class="w">
+    <a class="brand" href="{{ '/' | relative_url }}">Audience Ownership</a>
     <nav class="nav" aria-label="Main">
-      <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Blog</a>
-      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
-      <a class="nav-cta" href="{{ '/subscribe/' | relative_url }}"{% if page.url == '/subscribe/' %} aria-current="page"{% endif %}>Subscribe</a>
+      {{ links }}
+      <a class="btn" href="{{ '/subscribe/' | relative_url }}">Subscribe</a>
     </nav>
+    <details class="menu">
+      <summary>Menu</summary>
+      <nav aria-label="Main">
+        {{ links }}
+        <a href="{{ '/subscribe/' | relative_url }}">Subscribe</a>
+      </nav>
+    </details>
   </div>
 </header>
 <main id="main">
 {{ content }}
 </main>
 <footer class="foot">
-  <div class="wrap foot-row">
-    <p>© {{ 'now' | date: '%Y' }} {{ site.title }}</p>
-    <nav class="nav" aria-label="Footer">
-      <a href="{{ '/blog/' | relative_url }}">Blog</a>
-      <a href="{{ '/about/' | relative_url }}">About</a>
+  <div class="w">
+    <div>
+      <a class="brand" href="{{ '/' | relative_url }}">Audience Ownership</a>
+      <p>You built the audience. You should own the relationship. Real stories and plain-English steps for creators, athletes and entrepreneurs.</p>
+    </div>
+    <nav aria-label="Footer">
+      {{ links }}
       <a href="{{ '/subscribe/' | relative_url }}">Subscribe</a>
+      <a href="{{ '/checklist/' | relative_url }}">Free checklist</a>
       <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
       {% if site.x_url != "" %}<a href="{{ site.x_url }}">X</a>{% endif %}
       {% if site.instagram_url != "" %}<a href="{{ site.instagram_url }}">Instagram</a>{% endif %}
       {% if site.facebook_url != "" %}<a href="{{ site.facebook_url }}">Facebook</a>{% endif %}
     </nav>
+    <p class="fine">© {{ 'now' | date: '%Y' }} {{ site.title }}. Photos from Unsplash. Some links are referral links, always labeled where they appear.</p>
   </div>
 </footer>
 </body>

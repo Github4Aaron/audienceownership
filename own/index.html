@@ -1,0 +1,50 @@
+---
+layout: default
+title: "Own Your Audience"
+description: "Six ways to own the line to the people who follow you, ranked by how much stays yours if a platform changes its mind."
+image: /assets/img/walnut-desk.jpg
+---
+{% include hero.html img="/assets/img/walnut-desk.jpg" kicker="Own Your Audience" title="Six ways to own the line to your people" lede="Followers live on a platform. Subscribers, members and readers can live with you. Here's how to build each kind of direct line, starting with the one that matters most." %}
+
+<section class="band">
+  <div class="w narrow">
+    <p class="kicker">The simple version</p>
+    <h2>Rented reach vs. owned relationships</h2>
+    <p class="lede mute" style="max-width:none">Think of a platform as a shop you rent in someone else's mall. The mall decides the opening hours, who walks past your window and whether you can stay. An owned audience is your own street address: smaller, maybe, but nobody can change the locks.</p>
+    <p class="lede mute" style="max-width:none">You don't have to leave the mall. You just need a way to reach your people that doesn't depend on it. The six options below are ranked from "fully yours" to "partly yours."</p>
+  </div>
+</section>
+
+{% for w in site.data.ways %}
+<section class="band tight{% cycle ' brown', '' %}">
+  <div class="w split">
+    <div>
+      <p class="kicker">{{ forloop.index }} of 6 · {{ w.tag }}</p>
+      <h2>{{ w.name }}</h2>
+      <p class="lede">{{ w.short }}</p>
+    </div>
+    <div>
+      <h3 style="margin-bottom:12px">Why it works</h3>
+      <p class="mute">{{ w.why }}</p>
+      <h3 style="margin:32px 0 12px">How to start</h3>
+      <ol class="mute" style="padding-left:20px;margin:0">{% for s in w.start %}<li style="margin-bottom:8px">{{ s }}</li>{% endfor %}</ol>
+      {% if w.read %}<p style="margin-top:28px"><a class="link" href="{{ w.read | relative_url }}">{{ w.read_label }}</a></p>{% endif %}
+      {% if w.url %}<p class="src" style="margin-top:20px">Source: <a href="{{ w.url }}">{{ w.source }}</a></p>{% endif %}
+    </div>
+  </div>
+</section>
+{% endfor %}
+
+<section class="band brown">
+  <div class="w split middle">
+    <div>
+      <p class="kicker">Next step</p>
+      <h2>Not sure where you stand?</h2>
+      <p class="lede mute">The free 30-Minute Platform Risk Checklist walks you through 15 steps, from locking your accounts to building your first list.</p>
+      <div class="row"><a class="btn solid" href="{{ '/checklist/' | relative_url }}">Take the checklist</a><a class="btn" href="{{ '/alternatives/' | relative_url }}">See the alternatives</a></div>
+    </div>
+    <div class="photo"><img src="{{ '/assets/img/film-strip.jpg' | relative_url }}" alt="Hands holding a strip of film next to an old camera" loading="lazy"></div>
+  </div>
+</section>
+
+{% include signup.html %}

@@ -2,58 +2,83 @@
 layout: default
 title: "Audience Ownership"
 ---
-<section class="hero">
-  {% include hero-art.svg %}
-  <div class="wrap hero-in">
-    <h1>You built the audience. You should own the relationship.</h1>
-    <div>
-      <p>Platforms give creators, athletes and entrepreneurs reach, and keep the relationship for themselves. We write about building a direct line to the people who follow you.</p>
-      <div class="actions">
-        <a class="btn solid" href="{{ '/blog/' | relative_url }}">Read the blog</a>
-        <a class="btn" href="{{ '/about/' | relative_url }}">Why ownership matters</a>
-      </div>
-    </div>
-  </div>
-</section>
+{% capture actions %}<a class="btn solid" href="{{ '/own/' | relative_url }}">Start owning yours</a><a class="btn" href="{{ '/blog/' | relative_url }}">Read the stories</a>{% endcapture %}
+{% include hero.html size="full" center=true img="/assets/img/podcast-woman.jpg" alt="A creator recording a podcast at home" title="You built the audience. You should own the relationship." lede="Real stories of creators and athletes who lost their reach overnight, and the plain-English steps to make sure it never happens to you." actions=actions %}
 
-<section class="section">
-  <div class="wrap split">
-    <div>
-      <h2>Rented reach, owned relationships</h2>
-      <p class="muted">A following on a platform lives on someone else's terms. An owned audience goes wherever you go.</p>
-    </div>
-    <div class="points">
-      <div class="glass"><h3>The algorithm decides</h3><p>On a platform, a formula you can't see chooses who sees each post.</p></div>
-      <div class="glass"><h3>Accounts can vanish</h3><p>A suspension or a dying app can cut you off from everyone overnight.</p></div>
-      <div class="glass"><h3>A direct line stays</h3><p>An email list or community you control reaches every member, every time.</p></div>
-      <div class="glass"><h3>It travels with you</h3><p>Change teams, tools or careers, and your audience comes along.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section flush">
-  <div class="wrap">
-    <div class="head-row"><h2>New here? Start with three steps</h2></div>
-    <ol class="steps">
-      <li class="glass"><span class="num">1</span><h3>Learn the idea</h3><p>What audience ownership means, in plain English, with one simple example.</p><a href="{{ '/blog/what-audience-ownership-means/' | relative_url }}">Read the 2-minute intro →</a></li>
-      <li class="glass"><span class="num">2</span><h3>Check your risk</h3><p>Fifteen steps so one ban, outage or policy change can't cut you off.</p><a href="{{ '/checklist/' | relative_url }}">Take the free checklist →</a></li>
-      <li class="glass"><span class="num">3</span><h3>Get one lesson a week</h3><p>A real story of reach lost overnight, and the practical fix.</p><a href="{{ '/subscribe/' | relative_url }}">Join the weekly email →</a></li>
-    </ol>
-  </div>
-</section>
-
-<section class="section flush">
-  <div class="wrap">
-    <div class="head-row"><h2>Latest from the blog</h2><a class="btn" href="{{ '/blog/' | relative_url }}">All posts</a></div>
-    <div class="cards">
-      {% for post in site.posts limit:3 %}
-      <a class="glass card" href="{{ post.url | relative_url }}">
-        <span class="date">{{ post.date | date: "%b %-d, %Y" }} · {% include read-time.html content=post.content %}</span>
-        <h3>{{ post.title }}</h3>
-        <p>{% if post.description %}{{ post.description }}{% else %}{{ post.excerpt | strip_html | truncate: 140 }}{% endif %}</p>
-      </a>
+<section class="band brown">
+  <div class="w">
+    <h2 style="max-width:18ch">A following is rented. A relationship is owned.</h2>
+    <p class="lede mute">Every number below happened to people who did nothing wrong. The platform changed, and their reach went with it.</p>
+    <div class="stats">
+      {% for s in site.data.stats %}
+      <div class="stat"><b>{{ s.num }}</b><p>{{ s.text }}</p><span class="src"><a href="{{ s.url }}">{{ s.source }}</a></span></div>
       {% endfor %}
     </div>
-    {% include signup.html %}
   </div>
 </section>
+
+<section class="band" id="own">
+  <div class="w">
+    <p class="kicker">Own Your Audience</p>
+    <h2 style="max-width:16ch">Six ways to own the line to your people</h2>
+    <p class="lede mute">Ranked by how much of the relationship stays yours if a platform changes its mind tomorrow.</p>
+    <ul class="ways">
+      {% for w in site.data.ways %}
+      <li><span class="tag">{{ w.tag }}</span><h3>{{ w.name }}</h3><p>{{ w.short }}</p></li>
+      {% endfor %}
+    </ul>
+    <div class="row"><a class="btn solid" href="{{ '/own/' | relative_url }}">How to start each one</a></div>
+  </div>
+</section>
+
+<section class="band brown" id="alts">
+  <div class="w">
+    <p class="kicker">Alternatives</p>
+    <h2 style="max-width:16ch">Beyond YouTube: where else your work can live</h2>
+    <p class="lede mute">None of these replace an email list. They do spread your risk, and some pay creators far more directly.</p>
+    <ul class="alts">
+      {% for a in site.data.alternatives %}
+      <li{% if a.me %} class="me"{% endif %}><div><h3>{{ a.name }}</h3><span class="what">{{ a.what }}</span></div><p>{{ a.short }}</p></li>
+      {% endfor %}
+    </ul>
+    <div class="row"><a class="btn solid" href="{{ '/alternatives/' | relative_url }}">Compare them properly</a></div>
+  </div>
+</section>
+
+<section class="band" id="riftn">
+  <div class="w split">
+    <div>
+      <p class="kicker">Field notes</p>
+      <blockquote class="quote">“I don't tell you to leave anywhere. I tell you to keep a door you own. Here's the one I'm building behind.”</blockquote>
+      <div class="row"><a class="btn solid" href="https://riftn.com/r/N849U2PZ" rel="sponsored noopener">Have a look at Riftn</a><a class="btn" href="{{ '/riftn/' | relative_url }}">Why I support it</a></div>
+    </div>
+    <div class="ledger">
+      <div><h3>Why I'm on it</h3><ul><li>It's open source: the code is public, and anyone can build on it.</li><li>It calls itself user-owned, and it publishes its own numbers on a public stats page.</li><li>Video, streaming, messaging and communities in one place.</li></ul></div>
+      <div><h3>What to watch</h3><ul><li>It's early. The audience is small next to YouTube.</li><li>Its token hasn't launched on-chain yet, by its own docs.</li><li>Test anything it promises before you rely on it.</li></ul></div>
+      <p class="disc">Disclosure: I've supported Riftn since its DeHub days and hold its token. The button above is my referral link; if you join through it, I earn a share of what you spend there. It costs you nothing, and I'd write the same notes without it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band brown" id="posts">
+  <div class="w">
+    <div class="head"><h2>Latest stories</h2><a class="btn" href="{{ '/blog/' | relative_url }}">All stories</a></div>
+    <div class="cards">
+      {% for post in site.posts limit:3 %}{% include card.html post=post %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="w">
+    <p class="kicker">New here?</p>
+    <h2 style="max-width:16ch">Start with three steps</h2>
+    <ul class="ways">
+      <li><span class="tag">2 minutes</span><h3>Learn the idea</h3><p>What audience ownership means, in plain English, with one simple example.</p><p style="margin-top:18px"><a class="link" href="{{ '/blog/what-audience-ownership-means/' | relative_url }}">Read the intro</a></p></li>
+      <li><span class="tag">30 minutes</span><h3>Check your risk</h3><p>Fifteen steps so one ban, outage or policy change can't cut you off.</p><p style="margin-top:18px"><a class="link" href="{{ '/checklist/' | relative_url }}">Take the free checklist</a></p></li>
+      <li><span class="tag">Weekly</span><h3>Get one lesson a week</h3><p>A real story of reach lost overnight, and the practical fix.</p><p style="margin-top:18px"><a class="link" href="{{ '/subscribe/' | relative_url }}">Join the email</a></p></li>
+    </ul>
+  </div>
+</section>
+
+{% include signup.html %}

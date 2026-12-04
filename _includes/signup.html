@@ -1,23 +1,17 @@
-{% if site.kit_form_action != "" %}
-<form class="glass signup" action="{{ site.kit_form_action }}" method="post">
-  <h2>Own your audience</h2>
-  <p>One short, practical email a week on building a direct line to the people who follow you.</p>
-  <div class="row">
-    <label class="sr" for="email">Email address</label>
-    <input id="email" name="email_address" type="email" required autocomplete="email" placeholder="you@example.com">
-    <button class="btn" type="submit">Subscribe</button>
+<section class="join on-photo" id="join">
+  <img src="{{ '/assets/img/record-player.jpg' | relative_url }}" alt="" loading="lazy">
+  <div class="w">
+    <h2>One real story and one practical step, every week</h2>
+    <p class="lede">Plus the free 30-Minute Platform Risk Checklist when you join.</p>
+    {% if site.kit_form_action != "" %}
+    <form action="{{ site.kit_form_action }}" method="post">
+      <label class="sr" for="join-email">Email address</label>
+      <input id="join-email" name="email_address" type="email" required autocomplete="email" placeholder="you@example.com">
+      <button type="submit">Subscribe</button>
+    </form>
+    <p class="small">No spam. Unsubscribe any time. Or start with the free <a href="{{ '/checklist/' | relative_url }}">checklist</a>.</p>
+    {% else %}
+    <div class="row" style="justify-content:center"><a class="btn solid" href="{{ '/checklist/' | relative_url }}">Get the free checklist</a></div>
+    {% endif %}
   </div>
-  <p class="small">No spam. Unsubscribe any time. Plus the free <a href="{{ '/checklist/' | relative_url }}">Platform Risk Checklist</a>.</p>
-</form>
-{% else %}
-<aside class="glass signup cta">
-  <div>
-    <h2>Could you reach your audience tomorrow?</h2>
-    <p>Take the free 30-minute Platform Risk Checklist: 15 steps so one ban, outage or policy change can't cut you off.</p>
-  </div>
-  <div class="actions">
-    <a class="btn solid" href="{{ '/checklist/' | relative_url }}">Get the checklist</a>
-    <a class="btn" href="{{ '/subscribe/' | relative_url }}">Weekly email</a>
-  </div>
-</aside>
-{% endif %}
+</section>

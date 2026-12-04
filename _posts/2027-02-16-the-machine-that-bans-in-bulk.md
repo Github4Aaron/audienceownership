@@ -1,4 +1,5 @@
 ---
+image: /assets/img/camera-red.jpg
 title: "The machine that bans channels in bulk"
 description: "Google researchers describe a system that terminated about 130,000 spam channels in six months, in clusters. Here's why honest creators should care."
 date: 2027-02-16 06:00:00 -0500

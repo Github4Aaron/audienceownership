@@ -1,4 +1,5 @@
 ---
+image: /assets/img/walnut-desk.jpg
 title: "Google sent 4,000 visitors a day. Then 200."
 description: "An independent review site lost 91% of its Google traffic. The people who still found it were the ones who searched for it by name."
 date: 2027-02-02 06:00:00 -0500

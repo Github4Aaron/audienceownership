@@ -1,4 +1,5 @@
 ---
+image: /assets/img/cameras-tan.jpg
 title: "YouTube just doubled the price of getting paid"
 description: "Starting February 1, 2027, new channels need 8,000 watch hours to earn ad money, up from 4,000. Here's what changes and what it means."
 date: 2027-01-05 06:00:00 -0500

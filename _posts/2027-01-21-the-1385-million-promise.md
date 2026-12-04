@@ -1,4 +1,5 @@
 ---
+image: /assets/img/beach-creator.jpg
 title: "The $13.85 million promise that disappeared"
 description: "A top quarterback recruit was promised a record NIL deal. It fell apart before he ever played a down. Promises aren't assets."
 date: 2027-01-21 06:00:00 -0500

@@ -1,4 +1,5 @@
 ---
+image: /assets/img/podcast-woman.jpg
 title: "How to move your followers onto your email list"
 description: "Seven steps that work on Instagram, TikTok and YouTube."
 ---

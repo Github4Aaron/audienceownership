@@ -3,12 +3,11 @@ layout: default
 title: "About"
 description: "Why Audience Ownership exists."
 permalink: /about/
+image: /assets/img/podcaster.jpg
 ---
-<div class="wrap post">
-<header class="post-head">
-<h1>About Audience Ownership</h1>
-<p class="lede">Social platforms gave creators access to audiences, but kept control of the relationship.</p>
-</header>
+{% include hero.html size="short" img="/assets/img/podcaster.jpg" kicker="About" title="Why this site exists" lede="Social platforms gave creators access to audiences, but kept control of the relationship." %}
+
+<article class="article w">
 <div class="prose" markdown="1">
 
 Audience Ownership explores a different model: one where creators, athletes and entrepreneurs build direct relationships with the people who follow them, instead of depending entirely on platforms, algorithms and advertising models they don't control.
@@ -21,7 +20,13 @@ Audience Ownership explores a different model: one where creators, athletes and 
 
 ## What you'll find here
 
-Plain-English guides, honest tool comparisons and the trends reshaping the creator economy. No jargon left unexplained.
+Real stories of people who lost their reach overnight, plain-English guides, honest comparisons of [the alternatives](/alternatives/) and [six ways to own your audience](/own/). No jargon left unexplained, and every fact links to its source.
+
+## A note on Riftn
+
+I build on Riftn, an open-source, user-owned social platform, and I hold its token. Where I link to it, I use a referral link and say so. [Here's why I support it, and exactly what I earn](/riftn/).
 
 </div>
-</div>
+</article>
+
+{% include signup.html %}

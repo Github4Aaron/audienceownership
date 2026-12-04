@@ -3,7 +3,5 @@ layout: default
 title: "Page not found"
 permalink: /404.html
 ---
-<div class="wrap page-head">
-  <h1>Page not found</h1>
-  <p>That page doesn't exist. Try the <a href="{{ '/blog/' | relative_url }}">blog</a>, the free <a href="{{ '/checklist/' | relative_url }}">checklist</a>, or go <a href="{{ '/' | relative_url }}">home</a>.</p>
-</div>
+{% capture actions %}<a class="btn solid" href="{{ '/' | relative_url }}">Go home</a><a class="btn" href="{{ '/blog/' | relative_url }}">Read the stories</a>{% endcapture %}
+{% include hero.html size="full" center=true img="/assets/img/camera-dark.jpg" title="That page isn't here" lede="It may have moved. Try the stories, the free checklist, or start from the home page." actions=actions %}

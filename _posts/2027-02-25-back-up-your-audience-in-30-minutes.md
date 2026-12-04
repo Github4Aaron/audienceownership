@@ -1,4 +1,5 @@
 ---
+image: /assets/img/walnut-desk.jpg
 title: "How to back up your audience in 30 minutes"
 description: "A step-by-step walkthrough of the free Platform Risk Checklist: lock your accounts, download your data and start a list you own."
 date: 2027-02-25 06:00:00 -0500

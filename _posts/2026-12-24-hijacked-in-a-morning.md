@@ -1,4 +1,5 @@
 ---
+image: /assets/img/podcaster-talk.jpg
 title: "15 million subscribers, hijacked in a morning"
 description: "Linus Tech Tips was hijacked by crypto scammers and pulled offline in a day. The hackers never needed his password."
 date: 2026-12-24 06:00:00 -0500

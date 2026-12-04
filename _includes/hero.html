@@ -1,0 +1,10 @@
+{%- comment -%} Photo hero. Pass: img, title, lede, kicker, size (full|short), center (true), alt {%- endcomment -%}
+<section class="hero on-photo {{ include.size }}{% if include.center %} center{% endif %}">
+  <img src="{{ include.img | relative_url }}" alt="{{ include.alt | default: '' }}"{% if include.size == 'full' %} fetchpriority="high"{% endif %}>
+  <div class="w">
+    {% if include.kicker %}<p class="kicker">{{ include.kicker }}</p>{% endif %}
+    <h1>{{ include.title }}</h1>
+    {% if include.lede %}<p class="lede">{{ include.lede }}</p>{% endif %}
+    {% if include.actions %}<div class="row">{{ include.actions }}</div>{% endif %}
+  </div>
+</section>

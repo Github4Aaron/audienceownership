@@ -1,4 +1,5 @@
 ---
+image: /assets/img/crowd-smiling.jpg
 title: "Your NIL deal now needs approval. Your audience doesn't."
 description: "Since 2025, college athletes' outside deals over $600 go through a clearinghouse. In its first year, it rejected nearly $90 million."
 date: 2027-01-19 06:00:00 -0500

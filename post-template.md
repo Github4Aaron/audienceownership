@@ -1,6 +1,7 @@
 ---
 title: "Your post title here"
 description: "One sentence that shows on the blog list and in Google results."
+image: /assets/img/film-strip.jpg   # the photo behind the post and its card; pick any file in assets/img
 ---
 Your opening paragraph. Keep it to two or three sentences.
 

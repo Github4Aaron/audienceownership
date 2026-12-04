@@ -1,4 +1,5 @@
 ---
+image: /assets/img/record-player.jpg
 title: "Bonus money is a promotion, not a paycheck"
 description: "Meta once paid some Reels creators up to $35,000 a month. Then it stopped offering new deals."
 date: 2027-02-09 06:00:00 -0500

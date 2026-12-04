@@ -1,4 +1,5 @@
 ---
+image: /assets/img/sprinter.jpg
 title: "Olympians: famous for two weeks, then what?"
 description: "An Olympic silver medalist says her sport barely covers rent, but her social following pays five times more. Here's the lesson for every athlete."
 date: 2027-01-28 06:00:00 -0500

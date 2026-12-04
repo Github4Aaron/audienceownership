@@ -1,4 +1,5 @@
 ---
+image: /assets/img/crowd-smiling.jpg
 title: "The day thousands of Facebook Groups vanished"
 description: "In June 2025, Facebook suspended communities about pets, parenting and gaming for 'terrorism.' Meta called it a technical error."
 date: 2027-02-18 06:00:00 -0500

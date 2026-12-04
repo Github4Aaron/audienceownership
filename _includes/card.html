@@ -1,0 +1,7 @@
+<a class="card" href="{{ include.post.url | relative_url }}">
+  {% assign img = include.post.image | default: '/assets/img/film-strip.jpg' %}{% if img contains 'og-image' %}{% assign img = '/assets/img/film-strip.jpg' %}{% endif %}
+  <img src="{{ img | relative_url }}" alt="" loading="lazy">
+  <span class="d">{{ include.post.date | date: "%b %-d, %Y" }} · {% include read-time.html content=include.post.content %}</span>
+  <h3>{{ include.post.title }}</h3>
+  {% if include.desc %}<p>{% if include.post.description %}{{ include.post.description }}{% else %}{{ include.post.excerpt | strip_html | truncate: 140 }}{% endif %}</p>{% endif %}
+</a>

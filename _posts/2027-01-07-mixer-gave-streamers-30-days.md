@@ -1,4 +1,5 @@
 ---
+image: /assets/img/podcaster.jpg
 title: "Mixer gave its streamers 30 days"
 description: "In June 2020, Microsoft announced it was shutting down its streaming platform. Partners found out the same moment as everyone else."
 date: 2027-01-07 06:00:00 -0500
