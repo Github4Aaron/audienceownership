@@ -230,3 +230,13 @@ p{margin:0}
   .compare tr.lead th,.compare tr.lead td{padding:4px 0;border-radius:0}
   .compare td::before{content:attr(data-label) ": ";font-weight:600;color:inherit}
 }
+
+/* Riftn note at the end of every post */
+.riftn-note{max-width:68ch;margin:72px auto 0;background:var(--brown);color:#fff;border-radius:24px;padding:clamp(28px,4vw,44px);display:grid;gap:8px}
+.riftn-note .kicker{color:var(--brown-mute);margin-bottom:12px}
+.riftn-note h2{font-size:clamp(26px,2.6vw,34px);margin-bottom:12px}
+.riftn-note p{color:var(--brown-mute)}
+.riftn-note .row{margin-top:20px}
+.riftn-note .btn.solid{background:#fff;color:var(--ink);border-color:#fff}
+.riftn-note .disc-line{margin-top:18px;font-size:13px}
+.riftn-note a:not(.btn){color:#fff}
