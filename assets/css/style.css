@@ -1,8 +1,8 @@
 /* Analog / Digital: vintage-white pages, technology-black type and buttons, natural-brown bands,
    photo-led heroes, Sora throughout, pill buttons, generous space. */
 :root{
-  --bg:#f2ece3;--paper:#faf6f0;--ink:#15120f;--mute:#6b6158;--line:#dcd2c5;
-  --brown:#3e2c20;--brown-ink:#f2ece3;--brown-mute:#cbb9a7;--brown-line:#5a4433;
+  --bg:#ffffff;--paper:#f6f4f1;--ink:#15120f;--mute:#5f5852;--line:#e4dfd8;
+  --brown:#3e2c20;--brown-ink:#ffffff;--brown-mute:#cbb9a7;--brown-line:#5a4433;
   --black:#15120f;--r:999px;--card-r:20px;
 }
 *{box-sizing:border-box;min-width:0}
