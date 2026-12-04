@@ -9,8 +9,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+<meta name="theme-color" content="#000000">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="{{ '/' | relative_url }}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="#fff"/><circle cx="12" cy="12" r="10.5" fill="none" stroke="#fff" stroke-opacity=".35"/></svg>{{ site.title }}</a>
@@ -21,7 +24,7 @@
     </nav>
   </div>
 </header>
-<main>
+<main id="main">
 {{ content }}
 </main>
 <footer class="foot">

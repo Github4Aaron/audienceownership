@@ -33,11 +33,22 @@ title: "Audience Ownership"
 
 <section class="section flush">
   <div class="wrap">
+    <div class="head-row"><h2>New here? Start with three steps</h2></div>
+    <ol class="steps">
+      <li class="glass"><span class="num">1</span><h3>Learn the idea</h3><p>What audience ownership means, in plain English, with one simple example.</p><a href="{{ '/blog/what-audience-ownership-means/' | relative_url }}">Read the 2-minute intro →</a></li>
+      <li class="glass"><span class="num">2</span><h3>Check your risk</h3><p>Fifteen steps so one ban, outage or policy change can't cut you off.</p><a href="{{ '/checklist/' | relative_url }}">Take the free checklist →</a></li>
+      <li class="glass"><span class="num">3</span><h3>Get one lesson a week</h3><p>A real story of reach lost overnight, and the practical fix.</p><a href="{{ '/subscribe/' | relative_url }}">Join the weekly email →</a></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section flush">
+  <div class="wrap">
     <div class="head-row"><h2>Latest from the blog</h2><a class="btn" href="{{ '/blog/' | relative_url }}">All posts</a></div>
     <div class="cards">
       {% for post in site.posts limit:3 %}
       <a class="glass card" href="{{ post.url | relative_url }}">
-        <span class="date">{{ post.date | date: "%b %-d, %Y" }}</span>
+        <span class="date">{{ post.date | date: "%b %-d, %Y" }} · {% include read-time.html content=post.content %}</span>
         <h3>{{ post.title }}</h3>
         <p>{% if post.description %}{{ post.description }}{% else %}{{ post.excerpt | strip_html | truncate: 140 }}{% endif %}</p>
       </a>

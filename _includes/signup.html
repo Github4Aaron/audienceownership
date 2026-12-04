@@ -7,6 +7,17 @@
     <input id="email" name="email_address" type="email" required autocomplete="email" placeholder="you@example.com">
     <button class="btn" type="submit">Subscribe</button>
   </div>
-  <p class="small">No spam. Unsubscribe any time.</p>
+  <p class="small">No spam. Unsubscribe any time. Plus the free <a href="{{ '/checklist/' | relative_url }}">Platform Risk Checklist</a>.</p>
 </form>
+{% else %}
+<aside class="glass signup cta">
+  <div>
+    <h2>Could you reach your audience tomorrow?</h2>
+    <p>Take the free 30-minute Platform Risk Checklist: 15 steps so one ban, outage or policy change can't cut you off.</p>
+  </div>
+  <div class="actions">
+    <a class="btn solid" href="{{ '/checklist/' | relative_url }}">Get the checklist</a>
+    <a class="btn" href="{{ '/subscribe/' | relative_url }}">Weekly email</a>
+  </div>
+</aside>
 {% endif %}

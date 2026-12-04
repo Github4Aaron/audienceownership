@@ -26,3 +26,12 @@ exclude:
   - README.md
   - POSTING-GUIDE.md
   - post-template.md
+
+# Share previews (X, LinkedIn, iMessage, Slack): every page uses this image unless a post sets its own "image:"
+twitter:
+  card: summary_large_image
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/og-image.png
