@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% seo %}
 {% feed_meta %}
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="{{ '/assets/fonts/sora-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
@@ -15,8 +14,8 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 {%- capture links -%}
-<a href="{{ '/own/' | relative_url }}"{% if page.url == '/own/' %} aria-current="page"{% endif %}>Own Your Audience</a>
-<a href="{{ '/riftn/' | relative_url }}"{% if page.url == '/riftn/' %} aria-current="page"{% endif %}>Riftn: A Rising Alternative</a>
+<a href="{{ '/own/' | relative_url }}"{% if page.url == '/own/' %} aria-current="page"{% endif %}>Own your audience</a>
+<a class="riftn-tab" href="{{ '/riftn/' | relative_url }}"{% if page.url == '/riftn/' %} aria-current="page"{% endif %}>Riftn</a>
 <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Blog</a>
 <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
 {%- endcapture %}
@@ -41,20 +40,36 @@
 </main>
 <footer class="foot">
   <div class="w">
-    <div>
+    <div class="foot-about">
       <a class="brand" href="{{ '/' | relative_url }}">Audience Ownership</a>
       <p>You built the audience. You should own the relationship. Real stories and plain-English steps for creators, athletes and entrepreneurs.</p>
+      <p class="foot-cta"><a class="btn" href="{{ '/subscribe/' | relative_url }}">Get the weekly email</a></p>
     </div>
-    <nav aria-label="Footer">
-      {{ links }}
-      <a href="{{ '/subscribe/' | relative_url }}">Subscribe</a>
+    <nav class="foot-col" aria-label="Learn">
+      <h2>Learn</h2>
+      <a href="{{ '/own/' | relative_url }}">Own your audience</a>
+      <a href="{{ '/blog/' | relative_url }}">Blog</a>
+      <a href="{{ '/risk-score/' | relative_url }}">Platform Risk Score</a>
       <a href="{{ '/checklist/' | relative_url }}">Free checklist</a>
+    </nav>
+    <nav class="foot-col" aria-label="Riftn">
+      <h2>Riftn</h2>
+      <a href="{{ '/riftn/' | relative_url }}">Why Riftn leads</a>
+      <a href="{{ '/riftn/#compare' | relative_url }}">How it compares</a>
+      <a href="{{ '/riftn/#try' | relative_url }}">Try it in a week</a>
+      <a href="{{ '/riftn/#disclosure' | relative_url }}">Disclosure</a>
+    </nav>
+    <nav class="foot-col" aria-label="Site">
+      <h2>Site</h2>
+      <a href="{{ '/about/' | relative_url }}">About</a>
+      <a href="{{ '/subscribe/' | relative_url }}">Subscribe</a>
+      <a href="{{ '/privacy/' | relative_url }}">Privacy</a>
       <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
       {% if site.x_url != "" %}<a href="{{ site.x_url }}">X</a>{% endif %}
       {% if site.instagram_url != "" %}<a href="{{ site.instagram_url }}">Instagram</a>{% endif %}
       {% if site.facebook_url != "" %}<a href="{{ site.facebook_url }}">Facebook</a>{% endif %}
     </nav>
-    <p class="fine">© {{ 'now' | date: '%Y' }} {{ site.title }}. Photos from Unsplash. Some links are referral links, always labeled where they appear.</p>
+    <p class="fine">© {{ 'now' | date: '%Y' }} {{ site.title }}. Photos from Unsplash. "Join Riftn" buttons use my referral link; <a href="{{ '/riftn/#disclosure' | relative_url }}">see exactly what I earn</a>.</p>
   </div>
 </footer>
 </body>

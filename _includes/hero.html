@@ -1,10 +1,12 @@
-{%- comment -%} Photo hero. Pass: img, title, lede, kicker, size (full|short), center (true), alt {%- endcomment -%}
-<section class="hero on-photo {{ include.size }}{% if include.center %} center{% endif %}">
-  <img src="{{ include.img | relative_url }}" alt="{{ include.alt | default: '' }}"{% if include.size == 'full' %} fetchpriority="high"{% endif %}>
+{%- comment -%} Photo hero. Pass: img, title, lede, kicker, height (full|short), center (true), alt, actions, note (small line under the buttons).
+  Note: the parameter is "height", not "size": in Liquid, include.size returns the number of parameters, which silently broke hero heights. {%- endcomment -%}
+<section class="hero on-photo {{ include.height | default: 'short' }}{% if include.center %} center{% endif %}">
+  <img src="{{ include.img | relative_url }}" alt="{{ include.alt | default: '' }}" fetchpriority="high">
   <div class="w">
     {% if include.kicker %}<p class="kicker">{{ include.kicker }}</p>{% endif %}
     <h1>{{ include.title }}</h1>
     {% if include.lede %}<p class="lede">{{ include.lede }}</p>{% endif %}
     {% if include.actions %}<div class="row">{{ include.actions }}</div>{% endif %}
+    {% if include.note %}<p class="ref-note">{{ include.note }}</p>{% endif %}
   </div>
 </section>

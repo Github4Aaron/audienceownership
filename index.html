@@ -2,12 +2,13 @@
 layout: default
 title: "Audience Ownership"
 ---
-{% capture actions %}<a class="btn solid" href="{{ '/own/' | relative_url }}">Start owning yours</a><a class="btn" href="{{ '/blog/' | relative_url }}">Read the stories</a>{% endcapture %}
-{% include hero.html size="full" center=true img="/assets/img/podcast-woman.jpg" alt="A creator recording a podcast at home" title="You built the audience. You should own the relationship." lede="Real stories of creators and athletes who lost their reach overnight, and the plain-English steps to make sure it never happens to you." actions=actions %}
+{% capture actions %}<a class="btn solid" href="{{ '/own/' | relative_url }}">Start owning yours</a><a class="btn" href="{{ '/blog/' | relative_url }}">Read the blog</a>{% endcapture %}
+{% include hero.html height="full" center=true img="/assets/img/podcast-woman.jpg" alt="A creator recording a podcast at home" title="You built the audience. You should own the relationship." lede="Real stories of creators and athletes who lost their reach overnight, and the plain-English steps to make sure it never happens to you." actions=actions %}
 
 <section class="band brown">
   <div class="w">
-    <h2 style="max-width:18ch">A following is rented. A relationship is owned.</h2>
+    <p class="kicker">Why it matters</p>
+    <h2 class="h-narrow">A following is rented. A relationship is owned.</h2>
     <p class="lede mute">Every number below happened to people who did nothing wrong. The platform changed, and their reach went with it.</p>
     <div class="stats">
       {% for s in site.data.stats %}
@@ -19,8 +20,8 @@ title: "Audience Ownership"
 
 <section class="band" id="own">
   <div class="w">
-    <p class="kicker">Own Your Audience</p>
-    <h2 style="max-width:16ch">Six ways to own the line to your people</h2>
+    <p class="kicker">Own your audience</p>
+    <h2 class="h-narrow">Six ways to own the line to your people</h2>
     <p class="lede mute">Ranked by how much of the relationship stays yours if a platform changes its mind tomorrow.</p>
     <ul class="ways">
       {% for w in site.data.ways %}
@@ -38,18 +39,19 @@ title: "Audience Ownership"
       <h2>The platform built for owning your audience</h2>
       <p class="lede mute">Riftn is open-source, user-owned social media: video, live streaming, a feed, messaging and communities in one place. It's where I'm building.</p>
       <div class="row"><a class="btn solid" href="https://riftn.com/r/N849U2PZ" rel="sponsored noopener">Join Riftn</a><a class="btn" href="{{ '/riftn/' | relative_url }}">Why Riftn leads</a></div>
+      <p class="ref-note">{% include ref-note.html %}</p>
     </div>
     <div class="ledger">
       <div><h3>Why it leads</h3><ul><li>Open source: the code is public on GitHub.</li><li>Built to be user-owned, with revenue sharing for creators.</li><li>It publishes its own users, revenue and costs.</li></ul></div>
       <div><h3>What to watch</h3><ul><li>It's early, and the audience is still small.</li><li>Its token hasn't launched on-chain yet, by its own docs.</li><li>Test what it promises with your own work.</li></ul></div>
-      <p class="disc">Also worth knowing: Nebula, Floatplane, Vimeo, PeerTube and Rumble. <a href="{{ '/riftn/#compare' | relative_url }}">See the comparison</a>. Disclosure: I've supported Riftn since its DeHub days and hold its token. The Join button is my referral link; if you join through it, I earn a share of what you spend there. It costs you nothing.</p>
+      <p class="disc">Also worth knowing: Nebula, Floatplane, Vimeo, PeerTube and Rumble. <a href="{{ '/riftn/#compare' | relative_url }}">See the comparison</a>. I've supported Riftn since its DeHub days and hold its token.</p>
     </div>
   </div>
 </section>
 
 <section class="band" id="posts">
   <div class="w">
-    <div class="head"><h2>Latest stories</h2><a class="btn" href="{{ '/blog/' | relative_url }}">All stories</a></div>
+    <div class="head"><div><p class="kicker">From the blog</p><h2>Latest posts</h2></div><a class="btn" href="{{ '/blog/' | relative_url }}">All posts</a></div>
     <div class="cards">
       {% for post in site.posts limit:3 %}{% include card.html post=post %}{% endfor %}
     </div>
@@ -59,11 +61,11 @@ title: "Audience Ownership"
 <section class="band brown">
   <div class="w">
     <p class="kicker">New here?</p>
-    <h2 style="max-width:16ch">Start with three steps</h2>
+    <h2 class="h-narrow">Start with three steps</h2>
     <ul class="ways">
-      <li><span class="tag">2 minutes</span><h3>Learn the idea</h3><p>What audience ownership means, in plain English, with one simple example.</p><p style="margin-top:18px"><a class="link" href="{{ '/blog/what-audience-ownership-means/' | relative_url }}">Read the intro</a></p></li>
-      <li><span class="tag">30 minutes</span><h3>Check your risk</h3><p>Fifteen steps so one ban, outage or policy change can't cut you off.</p><p style="margin-top:18px"><a class="link" href="{{ '/risk-score/' | relative_url }}">Take the 2-minute quiz</a> · <a class="link" href="{{ '/checklist/' | relative_url }}">Get the checklist</a></p></li>
-      <li><span class="tag">Weekly</span><h3>Get one lesson a week</h3><p>A real story of reach lost overnight, and the practical fix.</p><p style="margin-top:18px"><a class="link" href="{{ '/subscribe/' | relative_url }}">Join the email</a></p></li>
+      <li><span class="tag">2 minutes</span><h3>Learn the idea</h3><p>What audience ownership means, in plain English, with one simple example.</p><p class="more"><a class="link" href="{{ '/blog/what-audience-ownership-means/' | relative_url }}">Read the intro</a></p></li>
+      <li><span class="tag">2 to 30 minutes</span><h3>Check your risk</h3><p>Take the eight-question quiz, then close the gaps with the fifteen-step checklist.</p><p class="more"><a class="link" href="{{ '/risk-score/' | relative_url }}">Take the quiz</a><a class="link" href="{{ '/checklist/' | relative_url }}">Get the checklist</a></p></li>
+      <li><span class="tag">Weekly</span><h3>Get one lesson a week</h3><p>A real story of reach lost overnight, and the practical fix.</p><p class="more"><a class="link" href="{{ '/subscribe/' | relative_url }}">Join the email</a></p></li>
     </ul>
   </div>
 </section>

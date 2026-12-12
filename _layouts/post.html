@@ -8,7 +8,7 @@ layout: default
     <p class="kicker"><a href="{{ '/blog/' | relative_url }}">Blog</a></p>
     <h1>{{ page.title }}</h1>
     {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
-    <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time> · {% include read-time.html content=content %}</p>
+    <p class="meta">By <a href="{{ '/about/' | relative_url }}">{{ site.author }}</a> · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time> · {% include read-time.html content=content %}</p>
   </div>
 </section>
 <article class="article w">
@@ -16,12 +16,12 @@ layout: default
     {{ content }}
   </div>
   {% include riftn-callout.html %}
-  <p class="back"><a class="link" href="{{ '/blog/' | relative_url }}">← All stories</a></p>
+  <p class="back"><a class="link" href="{{ '/blog/' | relative_url }}">← All posts</a></p>
 </article>
 {% if site.related_posts.size > 0 %}
 <section class="band tight brown" aria-label="Keep reading">
   <div class="w">
-    <div class="head"><h2>Keep reading</h2><a class="btn" href="{{ '/blog/' | relative_url }}">All stories</a></div>
+    <div class="head"><h2>Keep reading</h2><a class="btn" href="{{ '/blog/' | relative_url }}">All posts</a></div>
     <div class="cards two">
       {% for post in site.related_posts limit:2 %}{% include card.html post=post desc=true %}{% endfor %}
     </div>
