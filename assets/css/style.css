@@ -240,3 +240,12 @@ p{margin:0}
 .riftn-note .btn.solid{background:#fff;color:var(--ink);border-color:#fff}
 .riftn-note .disc-line{margin-top:18px;font-size:13px}
 .riftn-note a:not(.btn){color:#fff}
+
+/* Platform Risk Score quiz */
+.quiz ol{padding-left:24px;margin:0 0 36px}
+.quiz li{padding:20px 0;border-top:1px solid var(--line);font-size:18px}
+.quiz li p{font-weight:600}
+.yn{display:flex;gap:28px;margin-top:12px}
+.yn label{display:flex;gap:8px;align-items:center;cursor:pointer;color:var(--mute)}
+.yn input{width:20px;height:20px;accent-color:var(--brown)}
+.result{margin-top:64px;padding-top:40px;border-top:2px solid var(--ink)}
