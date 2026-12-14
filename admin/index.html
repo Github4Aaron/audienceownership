@@ -1,0 +1,81 @@
+---
+layout: default
+title: "Traffic (admin)"
+description: "Shortcut to the site's private traffic dashboard."
+permalink: /admin/
+sitemap: false
+noindex: true
+analytics: false
+image: /assets/img/walnut-desk.jpg
+---
+{%- comment -%}
+  Admin shortcut. It holds no data: the numbers live in Umami and need Aaron's Umami login.
+  Not in the menu, the sitemap or search engines. Not counted as a visit.
+{%- endcomment -%}
+{% include hero.html img="/assets/img/walnut-desk.jpg" kicker="Admin" title="Your traffic" lede="Your visitor numbers live in Umami, behind your own login. This page is the shortcut, and a plain guide to reading them." %}
+
+<section class="band tight">
+  <div class="w narrow admin">
+
+    {% if site.umami_website_id == "" %}
+    <div class="admin-alert" role="status">
+      <h2>Counting isn't switched on yet</h2>
+      <p>Create your free Umami account, add audienceownership.io, then paste its Website ID into <code>_config.yml</code> (the line <code>umami_website_id</code>). Counting starts the next time the site publishes.</p>
+    </div>
+    {% endif %}
+
+    <div class="admin-open">
+      <h2>1. Open your dashboard</h2>
+      <p class="mute">Sign in with the email you used for Umami. Then click <strong>audienceownership.io</strong> in your list of websites.</p>
+      <div class="row"><a class="btn solid" href="https://cloud.umami.is" rel="noopener">Open traffic dashboard</a></div>
+      <p class="small mute">Tip: bookmark this page. The address is {{ '/admin/' | absolute_url }}</p>
+    </div>
+
+    <div class="admin-read">
+      <h2>2. What the numbers mean</h2>
+      <p class="mute">Pick the time period with the date menu at the top of the dashboard (for example, <strong>Last 7 days</strong>).</p>
+      <ul class="ticks">
+        <li><strong>Visitors:</strong> how many different people came. Someone who comes back on the same device in the same month counts once.</li>
+        <li><strong>Visits:</strong> how many separate times people came. One person reading in the morning and again at night is two visits.</li>
+        <li><strong>Views:</strong> every page opened, including repeats.</li>
+        <li><strong>Bounce rate:</strong> the share of visits that looked at one page and left.</li>
+        <li><strong>Visit duration:</strong> about how long a visit lasted.</li>
+        <li><strong>Pages:</strong> each page on the site and how many people viewed it. This is where to see which posts are working.</li>
+        <li><strong>Referrers:</strong> the sites that sent people here, such as Google, X or a newsletter.</li>
+        <li><strong>The chart:</strong> visitors and views over time, so you can see a post or an outreach email take off.</li>
+        <li><strong>Countries and devices:</strong> where readers are, and whether they read on a phone or a computer.</li>
+      </ul>
+    </div>
+
+    <div class="admin-me">
+      <h2>3. Don't count your own visits</h2>
+      <p class="mute">Press this once on each phone, tablet and computer you use to read the site. It only affects the browser you press it in.</p>
+      <div class="row">
+        <button type="button" class="btn solid" id="count-me" hidden>Stop counting my visits here</button>
+      </div>
+      <p class="small" id="count-state" aria-live="polite">Checking this browser…</p>
+    </div>
+
+    <p class="small mute admin-note">This page holds no numbers itself and isn't in the menu or search engines. Anyone who finds the address sees only this guide. Your numbers need your Umami sign-in.</p>
+  </div>
+</section>
+
+<script>
+(function () {
+  var key = 'umami.disabled';
+  var btn = document.getElementById('count-me');
+  var state = document.getElementById('count-state');
+  function show() {
+    var off;
+    try { off = localStorage.getItem(key) === '1'; } catch (e) { state.textContent = "This browser blocks site storage, so this button can't work here."; return; }
+    btn.hidden = false;
+    btn.textContent = off ? 'Count my visits here again' : 'Stop counting my visits here';
+    state.textContent = off ? 'Done: your visits from this browser are not counted.' : 'Your visits from this browser are being counted right now.';
+  }
+  btn.addEventListener('click', function () {
+    if (localStorage.getItem(key) === '1') { localStorage.removeItem(key); } else { localStorage.setItem(key, '1'); }
+    show();
+  });
+  show();
+})();
+</script>
