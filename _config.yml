@@ -7,6 +7,10 @@ author: "Aaron"
 # Optional email signup. Paste your Kit (or other) form "action" URL between the quotes to show the signup box.
 kit_form_action: "https://app.kit.com/forms/10283722/subscriptions"
 
+# Visitor counts (Umami Cloud, free plan). Paste your Umami "Website ID" between the quotes to switch counting on.
+# Empty = no counting, and the Privacy page says so. Your traffic dashboard: https://cloud.umami.is (shortcut: /admin/ on the site)
+umami_website_id: ""
+
 # Social links (leave empty to hide)
 x_url: ""
 instagram_url: ""

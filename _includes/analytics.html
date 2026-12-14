@@ -1,0 +1,8 @@
+{%- comment -%}
+  Privacy-friendly visitor counts with Umami Cloud (no cookies). Turned on by umami_website_id in _config.yml.
+  Counts only on the real domain, so previews and local builds never add fake visits.
+  A page can opt out with "analytics: false" in its front matter (the /admin/ page does).
+{%- endcomment -%}
+{%- if site.umami_website_id != "" and page.analytics != false -%}
+<script defer src="https://cloud.umami.is/script.js" data-website-id="{{ site.umami_website_id }}" data-domains="audienceownership.io,www.audienceownership.io" data-exclude-search="true"></script>
+{%- endif -%}
