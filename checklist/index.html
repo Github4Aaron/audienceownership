@@ -9,6 +9,7 @@ image: /assets/img/cameras-tan.jpg
 
 <section class="band tight">
 <div class="w checks">
+  <p class="progress no-print" id="progress" aria-live="polite" hidden></p>
 
   <section class="check-block">
     <h2><span class="num">1</span> Lock the doors</h2>
@@ -48,3 +49,24 @@ image: /assets/img/cameras-tan.jpg
   </div>
 <p class="done-note w">Done all 15? You can lose an account without losing your audience. Want one real story and one practical step like these every week? <a href="{{ '/subscribe/' | relative_url }}">Join the email</a>.</p>
 </section>
+
+<script>
+/* Remembers your ticks in this browser only (nothing is sent anywhere), and shows how many are done. */
+(function(){
+  var key='checklist.ticks', boxes=document.querySelectorAll('.checks input[type=checkbox]'), out=document.getElementById('progress'), saved=[];
+  try{ localStorage.getItem(key); }catch(e){ saved=null; }
+  if(saved!==null){ try{ saved=JSON.parse(localStorage.getItem(key)||'[]'); if(!Array.isArray(saved)) saved=[]; }catch(e){ saved=[]; } }
+  function update(){
+    var done=0, list=[];
+    for(var i=0;i<boxes.length;i++){ if(boxes[i].checked){done++; list.push(i);} }
+    out.textContent=done+' of '+boxes.length+' done'+(done===boxes.length?'. Nice work.':'')+(saved===null?'':' · Saved in this browser');
+    out.hidden=false;
+    if(saved!==null){ try{ localStorage.setItem(key, JSON.stringify(list)); }catch(e){} }
+  }
+  for(var i=0;i<boxes.length;i++){
+    if(saved && saved.indexOf(i)>-1) boxes[i].checked=true;
+    boxes[i].addEventListener('change',update);
+  }
+  update();
+})();
+</script>

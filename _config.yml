@@ -3,6 +3,8 @@ title: "Audience Ownership"
 description: "You built the audience. You should own the relationship. Practical guides for creators, athletes and entrepreneurs."
 url: "https://audienceownership.io"
 author: "Aaron"
+# Short line used in the home page's browser-tab and Google title (keep under ~40 characters)
+tagline: "Own the relationship with your audience"
 
 # Optional email signup. Paste your Kit (or other) form "action" URL between the quotes to show the signup box.
 kit_form_action: "https://app.kit.com/forms/10283722/subscriptions"
@@ -39,3 +41,9 @@ defaults:
       path: ""
     values:
       image: /assets/og-image.png
+  # Every post uses the post layout, even if its front matter leaves "layout:" out
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

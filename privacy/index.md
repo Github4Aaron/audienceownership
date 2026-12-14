@@ -34,7 +34,7 @@ This site adds no analytics, ad trackers or cookies of its own, and its fonts ar
 
 ## The quiz and the checklist
 
-The [Platform Risk Score](/risk-score/) and the [checklist](/checklist/) run entirely in your browser. Your answers and ticks aren't sent or stored anywhere.
+The [Platform Risk Score](/risk-score/) and the [checklist](/checklist/) run entirely in your browser. Your answers and ticks are never sent anywhere. The checklist remembers your ticks in your own browser so you can come back to them; clearing your browser's site data removes them.
 
 ## Links to other sites
 

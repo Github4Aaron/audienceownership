@@ -44,5 +44,5 @@
   start:
     - "Claim your handle there, even if it's not your main platform."
     - "Use your own domain as your handle so the name stays yours."
-  source: "Bluesky developer docs"
-  url: "https://docs.bsky.app/blog/incoming-migration"
+  source: "AT Protocol blog (Bluesky)"
+  url: "https://atproto.com/blog/incoming-migration"
