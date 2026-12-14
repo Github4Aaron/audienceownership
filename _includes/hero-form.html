@@ -1,0 +1,9 @@
+{%- comment -%} Email signup inside a photo hero (used on /subscribe/). Shows only when a Kit form is connected. {%- endcomment -%}
+{%- if site.kit_form_action != "" -%}
+<form class="hero-form" action="{{ site.kit_form_action }}" method="post">
+  <label class="sr" for="hero-email">Email address</label>
+  <input id="hero-email" name="email_address" type="email" required autocomplete="email" placeholder="you@example.com">
+  <button type="submit">Subscribe free</button>
+</form>
+<p class="small hero-form-note">No spam. One email a week. Unsubscribe any time.</p>
+{%- endif -%}

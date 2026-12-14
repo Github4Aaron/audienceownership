@@ -74,5 +74,11 @@
     <p class="fine">© {{ 'now' | date: '%Y' }} {{ site.title }}. Photos from Unsplash. "Join Riftn" buttons use my referral link; <a href="{{ '/riftn/#disclosure' | relative_url }}">see exactly what I earn</a>.</p>
   </div>
 </footer>
+<script>
+/* Close the phone menu with Escape or a tap outside it */
+(function(){var m=document.querySelector('.menu');if(!m)return;
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus();}});
+document.addEventListener('click',function(e){if(m.open&&!m.contains(e.target))m.open=false;});})();
+</script>
 </body>
 </html>

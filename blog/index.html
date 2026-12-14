@@ -8,6 +8,7 @@ image: /assets/img/film-strip.jpg
 
 <section class="band tight">
   <div class="w">
+    <h2 class="sr">All posts</h2>
     <div class="cards all">
       {% for post in site.posts %}{% include card.html post=post desc=true %}{% endfor %}
     </div>

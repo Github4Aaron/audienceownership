@@ -139,10 +139,10 @@ p{margin:0}
 .join::after{content:"";position:absolute;inset:0;background:rgba(12,9,7,.66);z-index:-1}
 .join h2{max-width:18ch;margin:0 auto}
 .join .lede{margin:24px auto 0;color:rgba(255,255,255,.86)}
-.join form{display:flex;gap:12px;max-width:580px;margin:44px auto 0;flex-wrap:wrap}
-.join input{flex:1 1 260px;min-height:56px;padding:0 22px;font:16px Sora,system-ui,sans-serif;border-radius:var(--r);border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.12);color:#fff}
-.join input::placeholder{color:rgba(255,255,255,.72)}
-.join button{min-height:56px;padding:0 32px;font:700 16px Sora,system-ui,sans-serif;border-radius:var(--r);border:0;background:#fff;color:var(--black);cursor:pointer}
+.join form,.hero-form{display:flex;gap:12px;max-width:580px;margin:44px auto 0;flex-wrap:wrap}
+.join input,.hero-form input{flex:1 1 260px;min-height:56px;padding:0 22px;font:16px Sora,system-ui,sans-serif;border-radius:var(--r);border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.12);color:#fff}
+.join input::placeholder,.hero-form input::placeholder{color:rgba(255,255,255,.72)}
+.join button,.hero-form button{min-height:56px;padding:0 32px;font:700 16px Sora,system-ui,sans-serif;border-radius:var(--r);border:0;background:#fff;color:var(--black);cursor:pointer}
 .join .small{margin-top:18px;color:rgba(255,255,255,.78)}
 .join .small a{color:#fff}
 
@@ -296,3 +296,17 @@ html:has(.subnav){scroll-padding-top:80px}
 .admin-alert{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--brown);border-radius:20px;padding:clamp(22px,3vw,34px)}
 .admin-alert h2{font-size:24px}
 .admin-note{border-top:1px solid var(--line);padding-top:24px}
+
+/* Signup form inside the Subscribe page's photo hero */
+.hero-form{margin:36px 0 0;max-width:560px}
+.hero-form-note{margin-top:14px;color:rgba(255,255,255,.78)}
+
+/* Platform Risk Score: the list of fixes for each "No" */
+.gaps{margin-top:36px;background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3.5vw,36px)}
+.gaps h3{margin-bottom:12px}
+.gaps ol{margin:0;padding-left:22px}
+.gaps li{padding:10px 0;border-top:1px solid var(--line)}
+.gaps li:first-child{border-top:0}
+
+/* Checklist progress line */
+.progress{font-weight:600;font-size:15px;color:var(--mute);text-align:center}
