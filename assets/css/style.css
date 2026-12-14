@@ -1,5 +1,7 @@
 /* Analog / Digital: vintage-white pages, technology-black type and buttons, natural-brown bands,
    photo-led heroes, Sora throughout, pill buttons, generous space. */
+@font-face{font-family:Sora;font-style:normal;font-weight:400 700;font-display:swap;src:url(../fonts/sora-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Sora;font-style:normal;font-weight:400 700;font-display:swap;src:url(../fonts/sora-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 :root{
   --bg:#ffffff;--paper:#f6f4f1;--ink:#15120f;--mute:#5f5852;--line:#e4dfd8;
   --brown:#3e2c20;--brown-ink:#ffffff;--brown-mute:#cbb9a7;--brown-line:#5a4433;
@@ -61,9 +63,9 @@ p{margin:0}
 @media(max-width:980px){.top .nav{display:none}.menu{display:block}}
 
 /* Photo heroes */
-.hero{position:relative;display:flex;align-items:flex-end;color:#fff;isolation:isolate;min-height:clamp(520px,72vh,760px)}
+.hero{position:relative;display:flex;align-items:flex-end;color:#fff;isolation:isolate;min-height:clamp(460px,60vh,640px)}
 .hero.full{min-height:min(100vh,960px);align-items:center}
-.hero.short{min-height:clamp(440px,58vh,600px)}
+.hero.short{min-height:clamp(460px,60vh,640px)}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,9,7,.55) 0%,rgba(12,9,7,.45) 40%,rgba(12,9,7,.86) 100%);z-index:-1}
 .hero .w{width:100%;padding-top:150px;padding-bottom:clamp(64px,8vw,110px)}
@@ -76,7 +78,9 @@ p{margin:0}
 .hero h1{max-width:18ch}
 .hero .meta{font-size:15px;color:rgba(255,255,255,.8);margin-top:26px}
 .hero .meta a{text-underline-offset:4px}
+.post-hero{min-height:clamp(500px,66vh,700px)}
 .post-hero h1{font-size:clamp(36px,5.4vw,72px);max-width:20ch}
+.hero .kicker a,.hero .meta a{color:inherit}
 
 /* Stats */
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(28px,4vw,56px);margin-top:72px}
@@ -98,19 +102,6 @@ p{margin:0}
 @media(max-width:900px){.ways{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.ways{grid-template-columns:minmax(0,1fr)}}
 
-.alts{list-style:none;padding:0;margin:72px 0 0}
-.alts>li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:20px 56px;padding:40px 0;border-top:1px solid var(--line)}
-.alts>li:last-child{border-bottom:1px solid var(--line)}
-.brown .alts>li{border-color:var(--brown-line)}
-.alts h3{margin-bottom:8px}
-.alts .what{font-size:15px;color:var(--mute)}
-.brown .alts .what{color:var(--brown-mute)}
-.alts .me h3::after{content:"  ·  where I'm building";font-size:14px;font-weight:600;opacity:.75;letter-spacing:0}
-.alts dl{margin:0;display:grid;gap:14px}
-.alts dt{font-size:13px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.08em}
-.brown .alts dt{color:var(--brown-mute)}
-.alts dd{margin:2px 0 0}
-@media(max-width:760px){.alts>li{grid-template-columns:minmax(0,1fr)}}
 
 /* Split sections and field notes */
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(40px,6vw,100px);align-items:start}
@@ -202,11 +193,7 @@ p{margin:0}
 .foot .w{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px}
 .foot .brand{color:#fff;font-size:22px}
 .foot p{margin-top:14px;max-width:42ch;font-size:15px;color:#a89c8f}
-.foot nav{display:grid;grid-template-columns:repeat(2,minmax(0,max-content));gap:12px 44px;align-content:start;font-size:15px}
-.foot nav a{text-decoration:none}
-.foot nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .foot .fine{grid-column:1/-1;border-top:1px solid #2e2924;padding-top:24px;font-size:13px;color:#8a7f73}
-@media(max-width:700px){.foot .w{grid-template-columns:minmax(0,1fr)}}
 
 /* Comparison chart on the Riftn tab */
 .table-wrap{margin-top:56px}
@@ -230,3 +217,72 @@ p{margin:0}
   .compare tr.lead th,.compare tr.lead td{padding:4px 0;border-radius:0}
   .compare td::before{content:attr(data-label) ": ";font-weight:600;color:inherit}
 }
+
+/* Riftn note at the end of every post */
+.riftn-note{max-width:68ch;margin:72px auto 0;background:var(--brown);color:#fff;border-radius:24px;padding:clamp(28px,4vw,44px);display:grid;gap:8px}
+.riftn-note .kicker{color:var(--brown-mute);margin-bottom:12px}
+.riftn-note h2{font-size:clamp(26px,2.6vw,34px);margin-bottom:12px}
+.riftn-note p{color:var(--brown-mute)}
+.riftn-note .row{margin-top:20px}
+.riftn-note .btn.solid{background:#fff;color:var(--ink);border-color:#fff}
+.riftn-note .disc-line{margin-top:18px;font-size:13px}
+.riftn-note a:not(.btn){color:#fff}
+
+/* Platform Risk Score quiz */
+.quiz ol{padding-left:24px;margin:0 0 36px}
+.quiz li{padding:20px 0;border-top:1px solid var(--line);font-size:18px}
+.quiz li p{font-weight:600}
+.yn{display:flex;gap:28px;margin-top:12px}
+.yn label{display:flex;gap:8px;align-items:center;cursor:pointer;color:var(--mute)}
+.yn input{width:20px;height:20px;accent-color:var(--brown)}
+.result{margin-top:64px;padding-top:40px;border-top:2px solid var(--ink)}
+
+/* Shared helpers (replace one-off inline styles so every page lines up) */
+.h-narrow{max-width:16ch}
+.wide{max-width:none}
+.gap{margin-top:20px}
+.row.center{justify-content:center}
+.sub-h{margin-bottom:12px}
+.sub-h~.sub-h,.split .sub-h+p+.sub-h{margin-top:32px}
+.more{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px 22px}
+.ways .src{margin-top:14px}
+.steps{padding-left:22px;margin:28px 0 0;color:var(--mute)}
+.steps li{margin-bottom:12px}
+.steps.tight{margin-top:0}
+.steps.tight li{margin-bottom:8px}
+.brown .steps{color:var(--brown-mute)}
+.points{padding-left:22px;margin:0;font-size:18px;color:var(--mute)}
+.points li{margin-bottom:22px}
+.points li:last-child{margin-bottom:0}
+.points b{color:var(--ink)}
+.sources{margin-top:28px;max-width:80ch}
+.head .kicker{margin-bottom:14px}
+
+/* Referral note: sits right under every Join Riftn button */
+.ref-note{font-size:13px;line-height:1.6;margin-top:16px;max-width:52ch;color:var(--mute)}
+.ref-note a{text-underline-offset:3px}
+.brown .ref-note,.riftn-note .ref-note{color:var(--brown-mute)}
+.hero .ref-note{color:rgba(255,255,255,.74)}
+.hero.center .ref-note{margin-inline:auto}
+.brown .ref-note a,.hero .ref-note a{color:#fff}
+
+/* On-this-page links under the Riftn hero */
+.subnav{position:sticky;top:0;z-index:15;background:var(--paper);border-bottom:1px solid var(--line)}
+.subnav .w{display:flex;gap:6px 30px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.subnav .w::-webkit-scrollbar{display:none}
+.subnav a{flex:none;display:inline-flex;align-items:center;min-height:56px;font-size:15px;font-weight:600;text-decoration:none;color:var(--mute)}
+.subnav a:hover{color:var(--ink)}
+html:has(.subnav){scroll-padding-top:80px}
+
+/* Footer columns */
+.foot .w{grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr))}
+.foot-col{display:grid;gap:12px;align-content:start;font-size:15px}
+.foot-col h2{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#8a7f73;margin-bottom:6px}
+.foot-col a{text-decoration:none}
+.foot-col a:hover{text-decoration:underline;text-underline-offset:5px}
+.foot-cta{margin-top:26px}
+.foot-cta .btn{min-height:46px;padding:0 22px;color:#fff;font-size:15px}
+.foot-cta .btn:hover{background:#fff;color:var(--black)}
+.foot .fine a{color:inherit}
+@media(max-width:900px){.foot .w{grid-template-columns:repeat(3,minmax(0,1fr))}.foot-about{grid-column:1/-1}}
+@media(max-width:560px){.foot .w{grid-template-columns:repeat(2,minmax(0,1fr))}}

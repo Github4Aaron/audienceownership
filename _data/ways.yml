@@ -30,6 +30,13 @@
   start:
     - "Before you sign up, find the export button in the tool's help pages."
     - "Download the member list once a month and keep a copy."
+- name: "A community you host"
+  tag: "Mostly yours"
+  short: "A forum or group where you hold the keys, not a feed that decides who sees you."
+  why: "A space you run reaches every member without an algorithm in between. The catch is that it needs someone to look after it."
+  start:
+    - "Start small: one space, one weekly prompt, one clear rule."
+    - "Keep the member list exportable, same as your email."
 - name: "Portable social"
   tag: "Partly yours"
   short: "On Bluesky, your account and followers can move to a different server. Most apps offer no such door."
@@ -39,10 +46,3 @@
     - "Use your own domain as your handle so the name stays yours."
   source: "Bluesky developer docs"
   url: "https://docs.bsky.app/blog/incoming-migration"
-- name: "A community you host"
-  tag: "Mostly yours"
-  short: "A forum or group where you hold the keys, not a feed that decides who sees you."
-  why: "A space you run reaches every member without an algorithm in between. The catch is that it needs someone to look after it."
-  start:
-    - "Start small: one space, one weekly prompt, one clear rule."
-    - "Keep the member list exportable, same as your email."

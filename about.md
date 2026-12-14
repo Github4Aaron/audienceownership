@@ -5,14 +5,14 @@ description: "Why Audience Ownership exists."
 permalink: /about/
 image: /assets/img/podcaster.jpg
 ---
-{% include hero.html size="short" img="/assets/img/podcaster.jpg" kicker="About" title="Why this site exists" lede="Social platforms gave creators access to audiences, but kept control of the relationship." %}
+{% include hero.html img="/assets/img/podcaster.jpg" kicker="About" title="Why this site exists" lede="Social platforms gave creators access to audiences, but kept control of the relationship." %}
 
 <article class="article w">
 <div class="prose" markdown="1">
 
-Audience Ownership explores a different model: one where creators, athletes and entrepreneurs build direct relationships with the people who follow them, instead of depending entirely on platforms, algorithms and advertising models they don't control.
+I'm Aaron, and I write Audience Ownership. It explores a different model: one where creators, athletes and entrepreneurs build direct relationships with the people who follow them, instead of depending entirely on platforms, algorithms and advertising models they don't control.
 
-## What we believe
+## What I believe
 
 - **Reach is rented.** A platform decides who sees your work, and it can change that decision any day.
 - **Relationships can be owned.** An email list, a community or a direct channel you control reaches every member, every time.

@@ -5,29 +5,41 @@ description: "Riftn is an open-source, user-owned social platform and my pick fo
 image: /assets/img/vintage-mic.jpg
 ---
 {% capture actions %}<a class="btn solid" href="https://riftn.com/r/N849U2PZ" rel="sponsored noopener">Join Riftn</a><a class="btn" href="#compare">See how it compares</a>{% endcapture %}
-{% include hero.html size="full" img="/assets/img/vintage-mic.jpg" kicker="Riftn: a rising alternative" title="The platform built for owning your audience" lede="Riftn is open-source, user-owned social media: video, live streaming, a feed, messaging and communities in one place. It's where I'm building, and why." actions=actions %}
+{% capture note %}{% include ref-note.html %}{% endcapture %}
+{% include hero.html height="full" img="/assets/img/vintage-mic.jpg" kicker="Riftn: a rising alternative" title="The platform built for owning your audience" lede="Riftn is open-source, user-owned social media: video, live streaming, a feed, messaging and communities in one place. It's where I'm building, and here's why." actions=actions note=note %}
+
+<nav class="subnav" aria-label="On this page">
+  <div class="w">
+    <a href="#why">Why it leads</a>
+    <a href="#features">What's on it</a>
+    <a href="#compare">How it compares</a>
+    <a href="#watch">What to watch</a>
+    <a href="#try">Try it</a>
+    <a href="#disclosure">Disclosure</a>
+  </div>
+</nav>
 
 <section class="band">
   <div class="w narrow">
     <p class="kicker">The short version</p>
     <blockquote class="quote">“Every other platform rents you an audience. Riftn is trying to let you own one.”</blockquote>
-    <p class="lede mute" style="max-width:none">Everything on this site comes back to one idea: keep a direct line to your people that no company can cut. Most platforms are built the other way round. Riftn is the one I've found that's designed around the same idea, so it's the one I back. You should still keep your email list. I do.</p>
+    <p class="lede mute wide">Everything on this site comes back to one idea: keep a direct line to your people that no company can cut. Most platforms are built the other way round. Riftn is the one I've found that's designed around the same idea, so it's the one I back. You should still keep your email list. I do.</p>
   </div>
 </section>
 
-<section class="band brown">
+<section class="band brown" id="why">
   <div class="w">
-    <p class="kicker">Why Riftn leads</p>
-    <h2 style="max-width:16ch">Three reasons Riftn leads on ownership</h2>
+    <p class="kicker">Why it leads</p>
+    <h2 class="h-narrow">Three reasons Riftn leads on ownership</h2>
     <ul class="ways">
-      <li><span class="tag">Open</span><h3>The code is public</h3><p>Riftn's apps are open source, with the code on GitHub. Anyone can read it, check it or build on it. That's a different promise from a black box.</p><p class="src" style="margin-top:14px"><a href="https://github.com/Riftn">Riftn on GitHub</a></p></li>
-      <li><span class="tag">Owned</span><h3>Built to be user-owned</h3><p>It describes itself as an open-source, user-owned social media protocol, with revenue sharing for creators built into its advertising.</p><p class="src" style="margin-top:14px"><a href="https://riftn.com/docs">Riftn docs</a></p></li>
-      <li><span class="tag">Visible</span><h3>It shows its numbers</h3><p>Riftn publishes its own users, revenue and costs on a public stats page. You don't have to take my word, or theirs, for how it's going.</p><p class="src" style="margin-top:14px"><a href="https://riftn.com/stats">Riftn stats page</a></p></li>
+      <li><span class="tag">Open</span><h3>The code is public</h3><p>Riftn's apps are open source, with the code on GitHub. Anyone can read it, check it or build on it. That's a different promise from a black box.</p><p class="src">Source: <a href="https://github.com/Riftn">Riftn on GitHub</a></p></li>
+      <li><span class="tag">Owned</span><h3>Built to be user-owned</h3><p>It describes itself as "the open source, user-owned social media protocol," with revenue sharing for creators built into its advertising.</p><p class="src">Sources: <a href="https://riftn.com/docs/overview">Riftn overview</a> · <a href="https://riftn.com/docs/advertising">Riftn advertising docs</a></p></li>
+      <li><span class="tag">Visible</span><h3>It shows its numbers</h3><p>Riftn publishes its own users, revenue and costs on a public stats page. You don't have to take my word, or theirs, for how it's going.</p><p class="src">Source: <a href="https://riftn.com/stats">Riftn stats page</a></p></li>
     </ul>
   </div>
 </section>
 
-<section class="band">
+<section class="band" id="features">
   <div class="w split middle">
     <div class="photo"><img src="{{ '/assets/img/home-studio.jpg' | relative_url }}" alt="A creator recording in a home studio" loading="lazy"></div>
     <div>
@@ -40,8 +52,9 @@ image: /assets/img/vintage-mic.jpg
         <li>Messaging and communities</li>
         <li>A built-in wallet</li>
       </ul>
-      <p class="src" style="margin-top:20px">Sources: <a href="https://riftn.com/docs">Riftn docs</a> · <a href="https://riftn.com/app/compare">Riftn compare page</a></p>
-      <div class="row"><a class="btn solid" href="https://riftn.com/r/N849U2PZ" rel="sponsored noopener">Have a look</a></div>
+      <p class="src gap">Sources: <a href="https://riftn.com/docs">Riftn docs</a> · <a href="https://riftn.com/app/compare">Riftn compare page</a></p>
+      <div class="row"><a class="btn solid" href="https://riftn.com/r/N849U2PZ" rel="sponsored noopener">Join Riftn</a></div>
+      <p class="ref-note">{% include ref-note.html %}</p>
     </div>
   </div>
 </section>
@@ -49,7 +62,7 @@ image: /assets/img/vintage-mic.jpg
 <section class="band brown" id="compare">
   <div class="w">
     <p class="kicker">How it compares</p>
-    <h2 style="max-width:18ch">Riftn and the other options, at a glance</h2>
+    <h2 class="h-narrow">Riftn and the other options, at a glance</h2>
     <p class="lede mute">Other platforms are worth knowing about. Here's the one-line version of each.</p>
     <div class="table-wrap">
       <table class="compare">
@@ -61,39 +74,40 @@ image: /assets/img/vintage-mic.jpg
         </tbody>
       </table>
     </div>
-    <p class="src" style="margin-top:28px;max-width:80ch">Sources: <a href="https://riftn.com/docs">Riftn docs</a> · <a href="https://talent.nebula.tv">Nebula</a> · <a href="https://picktheplatform.pages.dev/platforms/nebula">Pick the Platform: Nebula</a> · <a href="https://picktheplatform.pages.dev/platforms/floatplane">Pick the Platform: Floatplane</a> · <a href="https://vimeo.com/product/monetize-website-with-video-subscriptions">Vimeo</a> · <a href="https://joinpeertube.org/">JoinPeerTube</a> · <a href="https://blog.lon.tv/tag/peertube/">Lon.TV on PeerTube</a> · <a href="https://win.gg/rumble-ad-revenue-share/">WIN.gg on Rumble</a>. Terms change often; check each platform's current terms.</p>
+    <p class="src sources">Sources: <a href="https://riftn.com/docs">Riftn docs</a> · <a href="https://talent.nebula.tv">Nebula</a> · <a href="https://picktheplatform.pages.dev/platforms/nebula">Pick the Platform: Nebula</a> · <a href="https://picktheplatform.pages.dev/platforms/floatplane">Pick the Platform: Floatplane</a> · <a href="https://vimeo.com/product/monetize-website-with-video-subscriptions">Vimeo</a> · <a href="https://joinpeertube.org/">JoinPeerTube</a> · <a href="https://blog.lon.tv/tag/peertube/">Lon.TV on PeerTube</a> · <a href="https://win.gg/rumble-ad-revenue-share/">WIN.gg on Rumble</a>. Terms change often; check each platform's current terms.</p>
   </div>
 </section>
 
-<section class="band">
+<section class="band" id="watch">
   <div class="w split">
     <div>
       <p class="kicker">What to watch</p>
       <h2>Three reasons to go in with open eyes</h2>
       <p class="lede mute">I'd tell a friend all of this before they signed up, so I'm telling you.</p>
     </div>
-    <ol class="mute" style="padding-left:22px;margin:0;font-size:18px">
-      <li style="margin-bottom:22px"><b style="color:var(--ink)">It's early.</b> The audience is small next to YouTube or Instagram. Use it alongside the big platforms, not instead of them, while it grows.</li>
-      <li style="margin-bottom:22px"><b style="color:var(--ink)">The token isn't live yet.</b> By Riftn's own docs, its on-chain token has not launched and has no official contract address or exchange listing. Ignore anyone selling you one. (<a href="https://riftn.com/docs/token/overview">Riftn token page</a>)</li>
-      <li><b style="color:var(--ink)">Claims are the company's own.</b> Any promise about earnings or features comes from Riftn. Test it with your own work before you rely on it.</li>
+    <ol class="points">
+      <li><b>It's early.</b> The audience is small next to YouTube or Instagram. Use it alongside the big platforms, not instead of them, while it grows.</li>
+      <li><b>The token isn't live yet.</b> By Riftn's own docs, its on-chain token has not launched and has no official contract address or exchange listing. Ignore anyone selling you one. (<a href="https://riftn.com/docs/token/overview">Riftn token page</a>)</li>
+      <li><b>Claims are the company's own.</b> Any promise about earnings or features comes from Riftn. Test it with your own work before you rely on it.</li>
     </ol>
   </div>
 </section>
 
-<section class="band brown">
+<section class="band brown" id="try">
   <div class="w split middle">
     <div>
       <p class="kicker">Try it</p>
       <h2>How I'd test it in a week</h2>
-      <ol style="padding-left:22px;margin:32px 0 0;color:var(--brown-mute)">
-        <li style="margin-bottom:12px">Make an account and claim the name you use everywhere else.</li>
-        <li style="margin-bottom:12px">Post three things you've already made. No new work needed.</li>
-        <li style="margin-bottom:12px">Tell your email list it exists, so your first followers are people who already know you.</li>
+      <ol class="steps">
+        <li>Make an account and claim the name you use everywhere else.</li>
+        <li>Post three things you've already made. No new work needed.</li>
+        <li>Tell your email list it exists, so your first followers are people who already know you.</li>
         <li>After a week, compare replies, views and how it felt. Keep it if it earned a place.</li>
       </ol>
       <div class="row"><a class="btn solid" href="https://riftn.com/r/N849U2PZ" rel="sponsored noopener">Join Riftn</a></div>
+      <p class="ref-note">{% include ref-note.html %}</p>
     </div>
-    <div class="photo"><img src="{{ '/assets/img/podcaster-talk.jpg' | relative_url }}" alt="A creator talking into a microphone at his desk" loading="lazy"></div>
+    <div class="photo"><img src="{{ '/assets/img/podcaster-talk.jpg' | relative_url }}" alt="A creator talking into a microphone at a desk" loading="lazy"></div>
   </div>
 </section>
 
@@ -101,8 +115,8 @@ image: /assets/img/vintage-mic.jpg
   <div class="w narrow">
     <p class="kicker">Disclosure</p>
     <h2>Exactly what I get</h2>
-    <p class="lede mute" style="max-width:none">I've supported Riftn since its DeHub days and hold its token, so I benefit if it does well. The Riftn buttons on this site use my referral link. According to Riftn's affiliate page, if you join through it I earn 20% of what you spend on Riftn, plus 5% from people you invite. It costs you nothing extra.</p>
-    <p class="lede mute" style="max-width:none">Prefer no referral? Go straight to <a href="https://riftn.com">riftn.com</a>.</p>
+    <p class="lede mute wide">I've supported Riftn since its DeHub days and hold its token, so I benefit if it does well. The "Join Riftn" buttons on this site use my referral link. According to Riftn's affiliate page, if you join through it I earn 20% of what you spend on Riftn, plus 5% from people you invite. It costs you nothing extra.</p>
+    <p class="lede mute wide">Prefer no referral? Go straight to <a href="https://riftn.com">riftn.com</a>.</p>
   </div>
 </section>
 
